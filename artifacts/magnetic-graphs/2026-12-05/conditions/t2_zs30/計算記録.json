@@ -1,0 +1,411 @@
+{
+  "t_mm": 2,
+  "zs_mm": 30,
+  "source_files": [
+    {
+      "trial": 1,
+      "source_path": "/workspace/attachments/45479914-73db-4ce0-a5a7-32af1e98aab3/averages.csv",
+      "renamed_path": "/workspace/pme_new_measurements_20261205/t2_zs30/y-B_t=2_zs=30_1.csv",
+      "rows": 9,
+      "measurement_ids": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "sha256": "73335bd2e7ac824c6d7558852c11fbcbcdb0744c3c3ac82c43400b64343fa9f8"
+    },
+    {
+      "trial": 2,
+      "source_path": "/workspace/attachments/7ace6a6e-3d70-4758-8464-5705ca370093/averages.csv",
+      "renamed_path": "/workspace/pme_new_measurements_20261205/t2_zs30/y-B_t=2_zs=30_2.csv",
+      "rows": 9,
+      "measurement_ids": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "sha256": "95c1baf966f9e939bca1ef6dbdeee84eae76e39bbafad1156535204774b9d0b7"
+    },
+    {
+      "trial": 3,
+      "source_path": "/workspace/attachments/f87c5ecd-2dfd-491a-ab27-ce7ba0cd53ea/averages.csv",
+      "renamed_path": "/workspace/pme_new_measurements_20261205/t2_zs30/y-B_t=2_zs=30_3.csv",
+      "rows": 9,
+      "measurement_ids": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "sha256": "409008221088fb306bfcf43efd5eab20e89f58a1b5c19da8ee08ef8dd96e399d"
+    }
+  ],
+  "displacement_mapping": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0
+  ],
+  "mapping_basis": "User explicitly specified these two conditions have saved row order 0,0.5,...,3.5,4 mm.",
+  "statistic": "mean and sample SD of 3 trial-window means at the same branch and displacement (ddof=1)",
+  "units": "supplied *_mean_mT_nominal; no additional scaling",
+  "additional_zero_subtraction": false,
+  "peak_shared_between_branches": false,
+  "sequential_records": [
+    {
+      "data_row_1based": 1,
+      "displacement_mm": 0.0,
+      "source_measurement_ids": [
+        "1",
+        "1",
+        "1"
+      ],
+      "X": {
+        "values_mT": [
+          -3.0242857142857142e-05,
+          -0.00039490150375939853,
+          -0.0009433285714285716
+        ],
+        "mean_mT": -0.00045615764411027575,
+        "sample_SD_mT": 0.00045961463907949896
+      },
+      "Y": {
+        "values_mT": [
+          -0.0002987000000000001,
+          -0.0001044654135338346,
+          -0.00038445714285714294
+        ],
+        "mean_mT": -0.0002625408521303259,
+        "sample_SD_mT": 0.0001434554115513246
+      },
+      "Z": {
+        "values_mT": [
+          1.3671428571428575e-05,
+          1.3671428571428575e-05,
+          1.3671428571428575e-05
+        ],
+        "mean_mT": 1.3671428571428575e-05,
+        "sample_SD_mT": 0.0
+      }
+    },
+    {
+      "data_row_1based": 2,
+      "displacement_mm": 0.5,
+      "source_measurement_ids": [
+        "2",
+        "2",
+        "2"
+      ],
+      "X": {
+        "values_mT": [
+          -0.04021562571428572,
+          -0.06658134857142858,
+          -0.05737442857142858
+        ],
+        "mean_mT": -0.05472380095238096,
+        "sample_SD_mT": 0.013381225860363466
+      },
+      "Y": {
+        "values_mT": [
+          -0.020505900000000004,
+          -0.03591442857142858,
+          -0.030993957142857145
+        ],
+        "mean_mT": -0.029138095238095244,
+        "sample_SD_mT": 0.00787012425196023
+      },
+      "Z": {
+        "values_mT": [
+          1.3671428571428575e-05,
+          1.3671428571428575e-05,
+          1.3671428571428575e-05
+        ],
+        "mean_mT": 1.3671428571428575e-05,
+        "sample_SD_mT": 0.0
+      }
+    },
+    {
+      "data_row_1based": 3,
+      "displacement_mm": 1.0,
+      "source_measurement_ids": [
+        "3",
+        "3",
+        "3"
+      ],
+      "X": {
+        "values_mT": [
+          -0.09959190902255642,
+          -0.12406923909774438,
+          -0.11546142857142859
+        ],
+        "mean_mT": -0.11304085889724313,
+        "sample_SD_mT": 0.012416895347191865
+      },
+      "Y": {
+        "values_mT": [
+          -0.05196677894736843,
+          -0.06574520225563911,
+          -0.06175135714285715
+        ],
+        "mean_mT": -0.0598211127819549,
+        "sample_SD_mT": 0.007089119810319923
+      },
+      "Z": {
+        "values_mT": [
+          1.3671428571428575e-05,
+          1.3671428571428575e-05,
+          1.3671428571428575e-05
+        ],
+        "mean_mT": 1.3671428571428575e-05,
+        "sample_SD_mT": 0.0
+      }
+    },
+    {
+      "data_row_1based": 4,
+      "displacement_mm": 1.5,
+      "source_measurement_ids": [
+        "4",
+        "4",
+        "4"
+      ],
+      "X": {
+        "values_mT": [
+          -0.1814054661654136,
+          -0.19001989000000005,
+          -0.17575822857142862
+        ],
+        "mean_mT": -0.18239452824561408,
+        "sample_SD_mT": 0.007182090888081859
+      },
+      "Y": {
+        "values_mT": [
+          -0.09723120000000002,
+          -0.10320602857142859,
+          -0.09582055714285716
+        ],
+        "mean_mT": -0.09875259523809525,
+        "sample_SD_mT": 0.003920749884707693
+      },
+      "Z": {
+        "values_mT": [
+          1.3671428571428575e-05,
+          1.3671428571428575e-05,
+          1.3671428571428575e-05
+        ],
+        "mean_mT": 1.3671428571428575e-05,
+        "sample_SD_mT": 0.0
+      }
+    },
+    {
+      "data_row_1based": 5,
+      "displacement_mm": 2.0,
+      "source_measurement_ids": [
+        "5",
+        "5",
+        "5"
+      ],
+      "X": {
+        "values_mT": [
+          -0.2534962085714286,
+          -0.2524974071428572,
+          -0.2450073285714286
+        ],
+        "mean_mT": -0.2503336480952381,
+        "sample_SD_mT": 0.004639683267822825
+      },
+      "Y": {
+        "values_mT": [
+          -0.13855910000000002,
+          -0.1388847285714286,
+          -0.13456745714285717
+        ],
+        "mean_mT": -0.13733709523809526,
+        "sample_SD_mT": 0.002404096478009615
+      },
+      "Z": {
+        "values_mT": [
+          1.3671428571428575e-05,
+          1.3671428571428575e-05,
+          1.3671428571428575e-05
+        ],
+        "mean_mT": 1.3671428571428575e-05,
+        "sample_SD_mT": 0.0
+      }
+    },
+    {
+      "data_row_1based": 6,
+      "displacement_mm": 2.5,
+      "source_measurement_ids": [
+        "6",
+        "6",
+        "6"
+      ],
+      "X": {
+        "values_mT": [
+          -0.31731648785714295,
+          -0.3297219105263159,
+          -0.29743932857142863
+        ],
+        "mean_mT": -0.3148259089849625,
+        "sample_SD_mT": 0.016284763177811856
+      },
+      "Y": {
+        "values_mT": [
+          -0.1762156,
+          -0.18314941278195493,
+          -0.16515955714285718
+        ],
+        "mean_mT": -0.1748415233082707,
+        "sample_SD_mT": 0.009073301028013979
+      },
+      "Z": {
+        "values_mT": [
+          1.3671428571428575e-05,
+          1.3671428571428575e-05,
+          1.3671428571428575e-05
+        ],
+        "mean_mT": 1.3671428571428575e-05,
+        "sample_SD_mT": 0.0
+      }
+    },
+    {
+      "data_row_1based": 7,
+      "displacement_mm": 3.0,
+      "source_measurement_ids": [
+        "7",
+        "7",
+        "7"
+      ],
+      "X": {
+        "values_mT": [
+          -0.3967411285714286,
+          -0.4144189900000001,
+          -0.3923084022556392
+        ],
+        "mean_mT": -0.4011561736090226,
+        "sample_SD_mT": 0.01169781986582365
+      },
+      "Y": {
+        "values_mT": [
+          -0.22409246315789477,
+          -0.23457312857142862,
+          -0.2215604360902256
+        ],
+        "mean_mT": -0.226742009273183,
+        "sample_SD_mT": 0.006899102286918825
+      },
+      "Z": {
+        "values_mT": [
+          1.3671428571428575e-05,
+          1.3671428571428575e-05,
+          1.3671428571428575e-05
+        ],
+        "mean_mT": 1.3671428571428575e-05,
+        "sample_SD_mT": 0.0
+      }
+    },
+    {
+      "data_row_1based": 8,
+      "displacement_mm": 3.5,
+      "source_measurement_ids": [
+        "8",
+        "8",
+        "8"
+      ],
+      "X": {
+        "values_mT": [
+          -0.5088149635714286,
+          -0.4937716071428573,
+          -0.4865048285714287
+        ],
+        "mean_mT": -0.49636379976190487,
+        "sample_SD_mT": 0.011378713805181994
+      },
+      "Y": {
+        "values_mT": [
+          -0.2908729000000001,
+          -0.2818170285714286,
+          -0.27833495714285716
+        ],
+        "mean_mT": -0.28367496190476194,
+        "sample_SD_mT": 0.006472166559628916
+      },
+      "Z": {
+        "values_mT": [
+          1.3671428571428575e-05,
+          1.3671428571428575e-05,
+          1.3671428571428575e-05
+        ],
+        "mean_mT": 1.3671428571428575e-05,
+        "sample_SD_mT": 0.0
+      }
+    },
+    {
+      "data_row_1based": 9,
+      "displacement_mm": 4.0,
+      "source_measurement_ids": [
+        "9",
+        "9",
+        "9"
+      ],
+      "X": {
+        "values_mT": [
+          -0.5991000323308272,
+          -0.5897633624060152,
+          -0.5619976285714287
+        ],
+        "mean_mT": -0.5836203411027571,
+        "sample_SD_mT": 0.019298953967263898
+      },
+      "Y": {
+        "values_mT": [
+          -0.3451964631578948,
+          -0.3378781496240602,
+          -0.3227745571428572
+        ],
+        "mean_mT": -0.33528305664160407,
+        "sample_SD_mT": 0.01143399965136828
+      },
+      "Z": {
+        "values_mT": [
+          1.3671428571428575e-05,
+          1.3671428571428575e-05,
+          1.3671428571428575e-05
+        ],
+        "mean_mT": 1.3671428571428575e-05,
+        "sample_SD_mT": 0.0
+      }
+    }
+  ],
+  "y_axis_range_mT": [
+    -0.7,
+    0.1
+  ],
+  "y_axis_tick_mT": 0.1,
+  "axis_method": "nice limits enclosing means +/- sample SD; actual Sma4 Clear Scale not executed",
+  "native_application_rendering_checked": false,
+  "native_structure_and_embedded_data_verified": true,
+  "repeated_XY_output_runs": []
+}

@@ -1,0 +1,342 @@
+{
+  "version": 3,
+  "scope": "manual contour-guided correction of lower region including former orange interval; upper v2 estimates retained",
+  "A_reference_px": [
+    721.0,
+    830.0
+  ],
+  "mm_per_pixel_provisional": 0.025967292085650972,
+  "black_length_for_single_initial_scale_mm": 40,
+  "center_definition": "midpoint of selected side-face boundaries; endpoint B midpoint of separate black-clear junction corner estimates",
+  "method": "Visual manual contour guide estimates at six image heights plus two endpoint corners; PCHIP between guides; no mechanical model, nominal displacement or magnetic output fitting",
+  "guide_precision": "approximate visual digitization; no subpixel accuracy or calibrated uncertainty claimed",
+  "old_time_offset_s": 3.31,
+  "synchronization_status": "no cue; estimated association retained",
+  "coordinates_status": "2D projected side-face geometry, not calibrated 3D centroid positions",
+  "point_correspondence": "geometric node correspondence only, not material-point tracking",
+  "records": [
+    {
+      "record": 1,
+      "video_s": 21.19375555555556,
+      "nominal_tip_displacement_mm": 0.0,
+      "lower_first_modified_point": 73,
+      "B_left_corner_px": [
+        728,
+        2369
+      ],
+      "B_right_corner_px": [
+        761,
+        2368
+      ],
+      "B_center_px": [
+        744.5,
+        2368.5
+      ],
+      "B_change_from_v2_px": 0.36706198178585
+    },
+    {
+      "record": 2,
+      "video_s": 35.743700000000004,
+      "nominal_tip_displacement_mm": 0.5,
+      "lower_first_modified_point": 73,
+      "B_left_corner_px": [
+        754,
+        2369
+      ],
+      "B_right_corner_px": [
+        791,
+        2367
+      ],
+      "B_center_px": [
+        772.5,
+        2368.0
+      ],
+      "B_change_from_v2_px": 5.223632817088088
+    },
+    {
+      "record": 3,
+      "video_s": 49.29707777777778,
+      "nominal_tip_displacement_mm": 1.0,
+      "lower_first_modified_point": 73,
+      "B_left_corner_px": [
+        787,
+        2368
+      ],
+      "B_right_corner_px": [
+        822,
+        2365
+      ],
+      "B_center_px": [
+        804.5,
+        2366.5
+      ],
+      "B_change_from_v2_px": 21.214728708375798
+    },
+    {
+      "record": 4,
+      "video_s": 60.857311111111116,
+      "nominal_tip_displacement_mm": 1.5,
+      "lower_first_modified_point": 73,
+      "B_left_corner_px": [
+        812,
+        2366
+      ],
+      "B_right_corner_px": [
+        847,
+        2363
+      ],
+      "B_center_px": [
+        829.5,
+        2364.5
+      ],
+      "B_change_from_v2_px": 20.19450347122842
+    },
+    {
+      "record": 5,
+      "video_s": 73.14836666666667,
+      "nominal_tip_displacement_mm": 2.0,
+      "lower_first_modified_point": 74,
+      "B_left_corner_px": [
+        834,
+        2364
+      ],
+      "B_right_corner_px": [
+        868,
+        2362
+      ],
+      "B_center_px": [
+        851.0,
+        2363.0
+      ],
+      "B_change_from_v2_px": 21.750458469813996
+    },
+    {
+      "record": 6,
+      "video_s": 84.47606666666667,
+      "nominal_tip_displacement_mm": 2.5,
+      "lower_first_modified_point": 74,
+      "B_left_corner_px": [
+        850,
+        2363
+      ],
+      "B_right_corner_px": [
+        887,
+        2360
+      ],
+      "B_center_px": [
+        868.5,
+        2361.5
+      ],
+      "B_change_from_v2_px": 6.810027950871195
+    },
+    {
+      "record": 7,
+      "video_s": 96.99964444444444,
+      "nominal_tip_displacement_mm": 3.0,
+      "lower_first_modified_point": 74,
+      "B_left_corner_px": [
+        872,
+        2365
+      ],
+      "B_right_corner_px": [
+        909,
+        2361
+      ],
+      "B_center_px": [
+        890.5,
+        2363.0
+      ],
+      "B_change_from_v2_px": 6.459757328764068
+    },
+    {
+      "record": 8,
+      "video_s": 108.62632222222223,
+      "nominal_tip_displacement_mm": 3.5,
+      "lower_first_modified_point": 74,
+      "B_left_corner_px": [
+        888,
+        2362
+      ],
+      "B_right_corner_px": [
+        925,
+        2358
+      ],
+      "B_center_px": [
+        906.5,
+        2360.0
+      ],
+      "B_change_from_v2_px": 9.802738381222891
+    },
+    {
+      "record": 9,
+      "video_s": 121.18313333333334,
+      "nominal_tip_displacement_mm": 4.0,
+      "lower_first_modified_point": 74,
+      "B_left_corner_px": [
+        916,
+        2359
+      ],
+      "B_right_corner_px": [
+        951,
+        2352
+      ],
+      "B_center_px": [
+        933.5,
+        2355.5
+      ],
+      "B_change_from_v2_px": 8.057497671204066
+    },
+    {
+      "record": 10,
+      "video_s": 131.61391111111112,
+      "nominal_tip_displacement_mm": 3.5,
+      "lower_first_modified_point": 74,
+      "B_left_corner_px": [
+        887,
+        2364
+      ],
+      "B_right_corner_px": [
+        924,
+        2359
+      ],
+      "B_center_px": [
+        905.5,
+        2361.5
+      ],
+      "B_change_from_v2_px": 7.903655862603884
+    },
+    {
+      "record": 11,
+      "video_s": 142.77552222222224,
+      "nominal_tip_displacement_mm": 3.0,
+      "lower_first_modified_point": 74,
+      "B_left_corner_px": [
+        870,
+        2362
+      ],
+      "B_right_corner_px": [
+        906,
+        2358
+      ],
+      "B_center_px": [
+        888.0,
+        2360.0
+      ],
+      "B_change_from_v2_px": 7.013340189096072
+    },
+    {
+      "record": 12,
+      "video_s": 152.20973333333333,
+      "nominal_tip_displacement_mm": 2.5,
+      "lower_first_modified_point": 74,
+      "B_left_corner_px": [
+        850,
+        2365
+      ],
+      "B_right_corner_px": [
+        887,
+        2360
+      ],
+      "B_center_px": [
+        868.5,
+        2362.5
+      ],
+      "B_change_from_v2_px": 6.71904009447034
+    },
+    {
+      "record": 13,
+      "video_s": 162.57407777777777,
+      "nominal_tip_displacement_mm": 2.0,
+      "lower_first_modified_point": 74,
+      "B_left_corner_px": [
+        826,
+        2366
+      ],
+      "B_right_corner_px": [
+        861,
+        2361
+      ],
+      "B_center_px": [
+        843.5,
+        2363.5
+      ],
+      "B_change_from_v2_px": 24.341486164137308
+    },
+    {
+      "record": 14,
+      "video_s": 171.87542222222223,
+      "nominal_tip_displacement_mm": 1.5,
+      "lower_first_modified_point": 73,
+      "B_left_corner_px": [
+        811,
+        2369
+      ],
+      "B_right_corner_px": [
+        846,
+        2365
+      ],
+      "B_center_px": [
+        828.5,
+        2367.0
+      ],
+      "B_change_from_v2_px": 17.129852246039214
+    },
+    {
+      "record": 15,
+      "video_s": 180.41272222222224,
+      "nominal_tip_displacement_mm": 1.0,
+      "lower_first_modified_point": 73,
+      "B_left_corner_px": [
+        788,
+        2369
+      ],
+      "B_right_corner_px": [
+        823,
+        2367
+      ],
+      "B_center_px": [
+        805.5,
+        2368.0
+      ],
+      "B_change_from_v2_px": 20.40445253431611
+    },
+    {
+      "record": 16,
+      "video_s": 191.20891111111112,
+      "nominal_tip_displacement_mm": 0.5,
+      "lower_first_modified_point": 73,
+      "B_left_corner_px": [
+        757,
+        2368
+      ],
+      "B_right_corner_px": [
+        792,
+        2366
+      ],
+      "B_center_px": [
+        774.5,
+        2367.0
+      ],
+      "B_change_from_v2_px": 23.166819371290234
+    },
+    {
+      "record": 17,
+      "video_s": 205.0944777777778,
+      "nominal_tip_displacement_mm": 0.0,
+      "lower_first_modified_point": 73,
+      "B_left_corner_px": [
+        728,
+        2368
+      ],
+      "B_right_corner_px": [
+        763,
+        2365
+      ],
+      "B_center_px": [
+        745.5,
+        2366.5
+      ],
+      "B_change_from_v2_px": 3.888156729899708
+    }
+  ]
+}

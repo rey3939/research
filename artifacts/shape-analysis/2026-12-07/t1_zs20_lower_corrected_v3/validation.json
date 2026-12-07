@@ -1,0 +1,126 @@
+{
+  "rows": 1717,
+  "records": 17,
+  "magnetic_CSV_bytes_unchanged": true,
+  "checks": [
+    {
+      "record": 1,
+      "node_count": 101,
+      "upper_pixel_coordinates_retained": true,
+      "center_equals_edge_midpoint": true,
+      "B_equals_end_corner_midpoint": true
+    },
+    {
+      "record": 2,
+      "node_count": 101,
+      "upper_pixel_coordinates_retained": true,
+      "center_equals_edge_midpoint": true,
+      "B_equals_end_corner_midpoint": true
+    },
+    {
+      "record": 3,
+      "node_count": 101,
+      "upper_pixel_coordinates_retained": true,
+      "center_equals_edge_midpoint": true,
+      "B_equals_end_corner_midpoint": true
+    },
+    {
+      "record": 4,
+      "node_count": 101,
+      "upper_pixel_coordinates_retained": true,
+      "center_equals_edge_midpoint": true,
+      "B_equals_end_corner_midpoint": true
+    },
+    {
+      "record": 5,
+      "node_count": 101,
+      "upper_pixel_coordinates_retained": true,
+      "center_equals_edge_midpoint": true,
+      "B_equals_end_corner_midpoint": true
+    },
+    {
+      "record": 6,
+      "node_count": 101,
+      "upper_pixel_coordinates_retained": true,
+      "center_equals_edge_midpoint": true,
+      "B_equals_end_corner_midpoint": true
+    },
+    {
+      "record": 7,
+      "node_count": 101,
+      "upper_pixel_coordinates_retained": true,
+      "center_equals_edge_midpoint": true,
+      "B_equals_end_corner_midpoint": true
+    },
+    {
+      "record": 8,
+      "node_count": 101,
+      "upper_pixel_coordinates_retained": true,
+      "center_equals_edge_midpoint": true,
+      "B_equals_end_corner_midpoint": true
+    },
+    {
+      "record": 9,
+      "node_count": 101,
+      "upper_pixel_coordinates_retained": true,
+      "center_equals_edge_midpoint": true,
+      "B_equals_end_corner_midpoint": true
+    },
+    {
+      "record": 10,
+      "node_count": 101,
+      "upper_pixel_coordinates_retained": true,
+      "center_equals_edge_midpoint": true,
+      "B_equals_end_corner_midpoint": true
+    },
+    {
+      "record": 11,
+      "node_count": 101,
+      "upper_pixel_coordinates_retained": true,
+      "center_equals_edge_midpoint": true,
+      "B_equals_end_corner_midpoint": true
+    },
+    {
+      "record": 12,
+      "node_count": 101,
+      "upper_pixel_coordinates_retained": true,
+      "center_equals_edge_midpoint": true,
+      "B_equals_end_corner_midpoint": true
+    },
+    {
+      "record": 13,
+      "node_count": 101,
+      "upper_pixel_coordinates_retained": true,
+      "center_equals_edge_midpoint": true,
+      "B_equals_end_corner_midpoint": true
+    },
+    {
+      "record": 14,
+      "node_count": 101,
+      "upper_pixel_coordinates_retained": true,
+      "center_equals_edge_midpoint": true,
+      "B_equals_end_corner_midpoint": true
+    },
+    {
+      "record": 15,
+      "node_count": 101,
+      "upper_pixel_coordinates_retained": true,
+      "center_equals_edge_midpoint": true,
+      "B_equals_end_corner_midpoint": true
+    },
+    {
+      "record": 16,
+      "node_count": 101,
+      "upper_pixel_coordinates_retained": true,
+      "center_equals_edge_midpoint": true,
+      "B_equals_end_corner_midpoint": true
+    },
+    {
+      "record": 17,
+      "node_count": 101,
+      "upper_pixel_coordinates_retained": true,
+      "center_equals_edge_midpoint": true,
+      "B_equals_end_corner_midpoint": true
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+[
+  {
+    "matrix_current_to_reference_original_pixels": [
+      [
+        0.9975462317806612,
+        0.0003245713861304459,
+        -81.12322042525862
+      ],
+      [
+        -0.0003245713861304459,
+        0.9975462317806612,
+        72.94468491601889
+      ]
+    ],
+    "registration_median_residual_px": 0.876430332660675,
+    "registration_p95_residual_px": 2.8643815517425537
+  },
+  {
+    "matrix_current_to_reference_original_pixels": [
+      [
+        0.9967580712972474,
+        0.000505291585420525,
+        -103.00240698146722
+      ],
+      [
+        -0.000505291585420525,
+        0.9967580712972474,
+        100.30783217382842
+      ]
+    ],
+    "registration_median_residual_px": 0.9704424738883972,
+    "registration_p95_residual_px": 2.8304855823516846
+  },
+  {
+    "matrix_current_to_reference_original_pixels": [
+      [
+        0.995480516338185,
+        -0.00023004403997299436,
+        -118.85769297099242
+      ],
+      [
+        0.00023004403997299436,
+        0.995480516338185,
+        115.01997489827447
+      ]
+    ],
+    "registration_median_residual_px": 0.8999238014221191,
+    "registration_p95_residual_px": 3.0169944763183594
+  },
+  {
+    "matrix_current_to_reference_original_pixels": [
+      [
+        0.9953292439200636,
+        -0.00041448485089723365,
+        -130.07105599398466
+      ],
+      [
+        0.00041448485089723365,
+        0.9953292439200636,
+        129.52667491587306
+      ]
+    ],
+    "registration_median_residual_px": 0.967199981212616,
+    "registration_p95_residual_px": 2.5595173835754395
+  },
+  {
+    "matrix_current_to_reference_original_pixels": [
+      [
+        0.9942335746920444,
+        0.0004688760647278048,
+        -166.0830084699284
+      ],
+      [
+        -0.0004688760647278048,
+        0.9942335746920444,
+        170.30607318201612
+      ]
+    ],
+    "registration_median_residual_px": 1.2482106685638428,
+    "registration_p95_residual_px": 3.318993091583252
+  },
+  {
+    "matrix_current_to_reference_original_pixels": [
+      [
+        0.9937089237532157,
+        0.0010269618773724165,
+        -169.425767447882
+      ],
+      [
+        -0.0010269618773724165,
+        0.9937089237532157,
+        166.61334705040008
+      ]
+    ],
+    "registration_median_residual_px": 1.1037547588348389,
+    "registration_p95_residual_px": 2.979618787765503
+  },
+  {
+    "matrix_current_to_reference_original_pixels": [
+      [
+        0.9947084719023549,
+        0.0010349412067535977,
+        -174.77671568472294
+      ],
+      [
+        -0.0010349412067535977,
+        0.9947084719023549,
+        173.91898180043208
+      ]
+    ],
+    "registration_median_residual_px": 1.2178195714950562,
+    "registration_p95_residual_px": 3.069795608520508
+  },
+  {
+    "matrix_current_to_reference_original_pixels": [
+      [
+        0.9919244197800459,
+        0.0006860878539276959,
+        -183.9878596193658
+      ],
+      [
+        -0.0006860878539276959,
+        0.9919244197800459,
+        191.82644302623592
+      ]
+    ],
+    "registration_median_residual_px": 1.2095553874969482,
+    "registration_p95_residual_px": 2.827042579650879
+  },
+  {
+    "matrix_current_to_reference_original_pixels": [
+      [
+        0.9920241049454963,
+        0.0003138125758017451,
+        -189.424982793716
+      ],
+      [
+        -0.0003138125758017451,
+        0.9920241049454963,
+        200.8224396103064
+      ]
+    ],
+    "registration_median_residual_px": 1.1231155395507812,
+    "registration_p95_residual_px": 3.273923873901367
+  },
+  {
+    "matrix_current_to_reference_original_pixels": [
+      [
+        0.9927077748438595,
+        0.0010790030164363953,
+        -202.6543474846101
+      ],
+      [
+        -0.0010790030164363953,
+        0.9927077748438595,
+        212.12051635315615
+      ]
+    ],
+    "registration_median_residual_px": 1.4576654434204102,
+    "registration_p95_residual_px": 3.330435276031494
+  },
+  {
+    "matrix_current_to_reference_original_pixels": [
+      [
+        0.9916900559603629,
+        0.0004308081639301855,
+        -210.65695774387203
+      ],
+      [
+        -0.0004308081639301855,
+        0.9916900559603629,
+        217.649349367769
+      ]
+    ],
+    "registration_median_residual_px": 1.314736008644104,
+    "registration_p95_residual_px": 3.1337661743164062
+  },
+  {
+    "matrix_current_to_reference_original_pixels": [
+      [
+        0.9902833499505428,
+        0.00011433659294213858,
+        -213.73244374476633
+      ],
+      [
+        -0.00011433659294213858,
+        0.9902833499505428,
+        223.3433375820407
+      ]
+    ],
+    "registration_median_residual_px": 1.3111683130264282,
+    "registration_p95_residual_px": 2.7837517261505127
+  },
+  {
+    "matrix_current_to_reference_original_pixels": [
+      [
+        0.9902230531526497,
+        0.0009089879827669572,
+        -230.0928910442298
+      ],
+      [
+        -0.0009089879827669572,
+        0.9902230531526497,
+        241.53327144295326
+      ]
+    ],
+    "registration_median_residual_px": 1.1407432556152344,
+    "registration_p95_residual_px": 3.141279935836792
+  },
+  {
+    "matrix_current_to_reference_original_pixels": [
+      [
+        0.9910018771878422,
+        0.001438297026464032,
+        -257.04004629450316
+      ],
+      [
+        -0.001438297026464032,
+        0.9910018771878422,
+        254.2148564068092
+      ]
+    ],
+    "registration_median_residual_px": 1.2856273651123047,
+    "registration_p95_residual_px": 2.820948362350464
+  },
+  {
+    "matrix_current_to_reference_original_pixels": [
+      [
+        0.9910801716054471,
+        0.0014538833660586235,
+        -252.08760260798138
+      ],
+      [
+        -0.0014538833660586235,
+        0.9910801716054471,
+        250.76726688287414
+      ]
+    ],
+    "registration_median_residual_px": 1.083771824836731,
+    "registration_p95_residual_px": 3.549381971359253
+  },
+  {
+    "matrix_current_to_reference_original_pixels": [
+      [
+        0.9913889250478424,
+        0.0015055152736739384,
+        -255.30150122526985
+      ],
+      [
+        -0.0015055152736739384,
+        0.9913889250478424,
+        254.80959065968958
+      ]
+    ],
+    "registration_median_residual_px": 1.2691996097564697,
+    "registration_p95_residual_px": 3.4910945892333984
+  },
+  {
+    "matrix_current_to_reference_original_pixels": [
+      [
+        0.9887096455939329,
+        0.001042929503669785,
+        -262.12993934634585
+      ],
+      [
+        -0.001042929503669785,
+        0.9887096455939329,
+        268.34644786490855
+      ]
+    ],
+    "registration_median_residual_px": 1.2156332731246948,
+    "registration_p95_residual_px": 2.9152402877807617
+  }
+]

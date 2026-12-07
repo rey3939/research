@@ -1,0 +1,30 @@
+{
+  "magpylib": "5.2.3",
+  "dipole_analytic_formula_check": true,
+  "dipole": {
+    "M_to_volume_and_moment_check": true,
+    "element_sum_equals_Collection": true,
+    "doubling_M_doubles_field": true,
+    "observer_fixed_for_all_convergence_runs_mm": [
+      0.0,
+      11.07314874473999,
+      20.0
+    ],
+    "max_delta_By_difference_N100_vs_N200_relative_to_N200_amplitude": 0.0001262774772029695,
+    "max_delta_By_difference_N50_vs_N200_relative_to_N200_amplitude": 0.00048721444308942645
+  },
+  "cuboid": {
+    "M_to_volume_and_moment_check": true,
+    "element_sum_equals_Collection": true,
+    "doubling_M_doubles_field": true,
+    "observer_fixed_for_all_convergence_runs_mm": [
+      0.0,
+      11.07314874473999,
+      20.0
+    ],
+    "max_delta_By_difference_N100_vs_N200_relative_to_N200_amplitude": 9.474398451888274e-05,
+    "max_delta_By_difference_N50_vs_N200_relative_to_N200_amplitude": 0.0002919883783832888
+  },
+  "dipole_vs_cuboid_max_difference_relative_to_cuboid_amplitude": 0.5122469448033952,
+  "scope": "implementation and numerical checks only; NOT validation against experimental fields or 3D geometry"
+}

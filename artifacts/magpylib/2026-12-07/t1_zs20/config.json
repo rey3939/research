@@ -1,0 +1,17 @@
+{
+  "coordinate_csv": "side_face_centerline_v3_PROVISIONAL.csv",
+  "output_directory": "results_unit_response",
+  "magnetic_free_length_mm": 40.0,
+  "width_mm": 10.0,
+  "thickness_mm": 1.0,
+  "n_segments": 100,
+  "sensor_z_mm": 20.0,
+  "surface_gap_mm": 10.0,
+  "sensor_side_image": 1,
+  "sensor_width_offset_mm": 0.0,
+  "observer_position_model_mm": null,
+  "magnetization_normal_sign": 1,
+  "effective_magnetization_Apm": null,
+  "sensor_By_sign_relative_to_model_Y": null,
+  "source_models": ["dipole", "cuboid"]
+}

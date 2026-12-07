@@ -1,0 +1,42 @@
+{
+  "config": {
+    "coordinate_csv": "side_face_centerline_v3_PROVISIONAL.csv",
+    "output_directory": "results_unit_response",
+    "magnetic_free_length_mm": 40.0,
+    "width_mm": 10.0,
+    "thickness_mm": 1.0,
+    "n_segments": 100,
+    "sensor_z_mm": 20.0,
+    "surface_gap_mm": 10.0,
+    "sensor_side_image": 1,
+    "sensor_width_offset_mm": 0.0,
+    "observer_position_model_mm": null,
+    "magnetization_normal_sign": 1,
+    "effective_magnetization_Apm": null,
+    "sensor_By_sign_relative_to_model_Y": null,
+    "source_models": [
+      "dipole",
+      "cuboid"
+    ]
+  },
+  "magpylib_version": "5.2.3",
+  "field_mode": "unit_magnetization_response_not_physical_prediction",
+  "field_output_unit": "uT_per_kApm",
+  "observer_fixed_model_mm": [
+    0.0,
+    11.07314874473999,
+    20.0
+  ],
+  "source_csv_sha256": "f74b72ae7fbb65061b60e7f0a3d8dcc9939724d5778ea721c7e02da2e1ccc5cd",
+  "image_shape_status": "provisional 2D side-face midpoint geometry; no full 3D calibration",
+  "axis_definition": "X=width/out of image; Y=image right, bending and thickness; Z=image down",
+  "sensor_Y_sign_calibrated": false,
+  "mechanics_assumption": "planar, inextensible homogeneous specimen; equal normalized arc-length cells each assigned L_ref/N and fixed volume; no material-point tracking",
+  "fixed_magnetic_volume_m3": 4.0000000000000003e-07,
+  "initial_and_final_projected_length_mm": [
+    39.99999999999999,
+    39.94929643822581
+  ],
+  "omitted": "particle rotation relative to matrix; magnetic-moment magnitude changes; self-consistent demagnetization; magnetic material inside clamp; 3D out-of-plane deformation",
+  "cuboid_status": "optional finite-cross-section approximation on same 1D centerline; not exact curved solid and not a ground truth"
+}

@@ -1,0 +1,260 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[margin=19mm,headheight=17pt]{geometry}
+\usepackage{fontspec}\setmainfont{Noto Sans CJK JP}
+\XeTeXlinebreaklocale "ja"\XeTeXlinebreakskip=0pt plus 1pt
+\usepackage{amsmath,amssymb,booktabs,array,tabularx,longtable,graphicx,xcolor,tikz,fancyhdr,enumitem,xurl}
+\usetikzlibrary{arrows.meta,calc,decorations.pathreplacing}
+\usepackage[unicode,colorlinks=true,urlcolor=blue!60!black]{hyperref}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small PMEの有効磁化Mを推定する実験計画}
+\fancyhead[R]{\small 2026年12月8日}\fancyfoot[C]{\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\emergencystretch}{2em}
+\setlist[enumerate]{leftmargin=6mm,itemsep=4pt,topsep=3pt}
+\setlist[itemize]{leftmargin=5mm,itemsep=3pt,topsep=3pt}
+\renewcommand{\arraystretch}{1.2}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\panel}[1]{\par\noindent\colorbox{blue!6}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par}
+\newcommand{\subt}[1]{\vspace{3pt}{\large\bfseries #1}\par}
+\newcommand{\blank}{\rule{22mm}{.3pt}}
+\begin{document}\fontsize{10}{14.2}\selectfont
+
+{\LARGE\bfseries PMEの有効磁化Mの推定・確認実験}\par
+{\large ガウスメータ測定とMagpylibによる静磁場計算を組み合わせる}\par
+
+\panel{\textbf{今回の到達目標：}未変形時の磁場から、一つの有効磁化Mを推定する。そのMを変更せず、推定に使わなかった位置の磁場を予測できるか確認する。得られたMは、後の曲げ磁場計算に固定値として入力する。}
+
+\subt{1．対象と、最初に確定する事項}
+\begin{tabularx}{\linewidth}{p{34mm}Y}
+\toprule
+対象 & 動画を解析したt＝1 mm・zs＝20 mmと同じ試料を優先する。追加の再着磁は行わず、現在の着磁状態を測る。\\
+確認済み & 曲げ試験の黒部自由長40 mm、幅10 mm、厚み1 mm。曲げ試験の初期間隔は表面から検出点まで10 mm。比較成分は厚み方向のBy。\\
+要実測 & 黒部の\textbf{全長} $L_b$、幅w、厚みt。全長はつかみの奥にある磁性部分も含める。40 mmは自由長であり、全長と決めつけない。\\
+機器 & 分解能1 $\mu$Tのガウスメータ。型式・レンジ・精度仕様・検出点位置・符号表示・応答時間は、機器の表示と取扱説明書で確認して記録する。\\
+主な仮定 & 黒部の有効磁化は一様で厚み方向。磁化の強さは測定中に変わらない。透明部分は非磁性として扱う。\\
+\bottomrule
+\end{tabularx}
+
+\subt{2．Mと、測定する磁束密度Bの違い}
+有効磁化M［A/m］は、\textbf{PME全体の単位体積あたりの磁気モーメント}である。磁性粉だけの磁化ではない。ガウスメータが測る外部磁束密度B［T］は、Mに加えて、試料形状・検出点・向きに依存する。表面のBをそのままMへ換算しない。
+
+本計画は、実測Bと形状を使った\textbf{逆推定}であり、VSMなどによる磁気モーメントの直接測定とは区別する。Mの推定値にも、位置・寸法・計器・モデルの不確かさが含まれる。
+
+\subt{3．推奨する実験の構成}
+\begin{enumerate}
+\item 試料を取り外せる場合、非磁性の支持具で自然な未変形状態を保持する。黒部全体の寸法と検出点の位置を把握できる配置にする。
+\item 中央位置の距離5・10・15 mmの\textbf{3条件}をM推定用とする。
+\item 別の距離2条件と、長手方向の別位置2条件の\textbf{4条件}を確認用とし、M推定へ混ぜない。
+\item 各条件を、プローブを置き直す\textbf{3セット}で測る。試料ありは計21配置。背景測定は全7位置で前後1回ずつ、計14配置。
+\end{enumerate}
+
+\panel{\textbf{取り外せない場合：}装着状態のまま、つかみ内を含む全磁性領域と固定具の影響を把握して計算する。磁性のある固定具の誘導磁化は、試料なしの背景を引くだけでは除去できないことがある。本書の基本手順は、非磁性の支持具で黒部全体を測れる配置を想定する。}
+
+\newpage
+\subt{4．配置と座標の定義}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,>=Latex,font=\small]
+\fill[gray!45] (0,0) rectangle (.48,5.2);
+\draw[thick] (0,0) rectangle (.48,5.2);
+\fill[cyan!10] (0,-.85) rectangle (.48,0);\draw[gray] (0,-.85) rectangle (.48,0);
+\node[anchor=east] at (-.2,5.2){黒部全体の上端：$z=0$};
+\node[anchor=east] at (-.2,0){黒部・透明部の境界：$z=L_b$};
+\node[anchor=east] at (-.2,-.45){透明部（磁場源から除外）};
+\draw[dashed] (-.12,4.3)--(.62,4.3);
+\node[anchor=east,align=right] at (-.2,4.3){曲げ試験の固定端A\\（本測定の原点とは別）};
+\draw[<->] (-.7,4.3)--node[left]{自由長40 mm}(-.7,0);
+\draw[dashed] (.24,5.5)--(.24,-1.05);
+\draw[->,very thick,blue] (.15,2.6)--(1.15,2.6)node[above]{M方向の仮定：$+Y$};
+\draw[<->] (.48,2.05)--node[below]{表面からの距離d}(4,2.05);
+\draw[dotted] (.48,2.6)--(4,2.6);
+\fill[red] (4,2.6)circle(.07);
+\draw[gray,fill=gray!8] (4.4,2.38) rectangle (5.75,2.82);
+\draw[gray] (4.05,2.6)--(4.4,2.6);
+\node[align=left,anchor=west] at (4.15,3.35){赤点：実効検出点\\物理的なプローブ先端と\\一致するか説明書で確認};
+\node[anchor=north] at (4,1.7){中央位置 $z=L_b/2$};
+\draw[->] (6.8,5.7)--(7.75,5.7)node[right]{$+Y$：厚み方向};
+\draw[->] (6.8,5.7)--(6.8,4.85)node[below]{$+Z$：長手方向};
+\node[align=left,anchor=west] at (5.8,.6){X：紙面の奥行き\\幅wの中央をX＝0};
+\end{tikzpicture}
+\end{center}
+図は寸法比を省略している。測定は片側面に統一し、プローブの感度軸を厚み方向へ向ける。検出点は幅の中央X＝0を基本とする。\textbf{dは試料表面から実効検出点まで}であり、プローブ筐体までの距離ではない。
+
+自然な反りがある場合は撮影して残し、計算にも形状を反映する。押しつけて直線化した状態を「無変形」と扱わない。非磁性の支持具でも、保持で試料を曲げていないか確認する。
+
+\subt{5．測定条件：推定用3点・確認用4点}
+\begin{tabularx}{\linewidth}{p{10mm}p{20mm}p{30mm}p{22mm}Y}
+\toprule
+ID & 用途 & 長手位置z & 表面距離d & 狙い\\\midrule
+C1 & M推定 & $L_b/2$ & 5 mm & 近い距離の静磁場\\
+C2 & M推定 & $L_b/2$ & 10 mm & 曲げ試験の間隔に近い条件\\
+C3 & M推定 & $L_b/2$ & 15 mm & 距離による減衰も同じMで説明する\\
+V1 & 確認のみ & $L_b/2$ & 7.5 mm & 推定に未使用の距離\\
+V2 & 確認のみ & $L_b/2$ & 12.5 mm & 推定に未使用の距離\\
+V3 & 確認のみ & $L_b/4$ & 10 mm & 長手方向の別位置\\
+V4 & 確認のみ & $3L_b/4$ & 10 mm & 長手方向の別位置\\
+\bottomrule
+\end{tabularx}
+3セットとも同じ7条件を測る。5・10・15 mmは\textbf{計画値}であり、実際に設定できた検出点の距離を記録し、計算にはその値を使う。信号が背景変動や分解能に対して小さすぎる条件では、無理にMを算出せず、測定限界を記録して距離等を見直す。
+
+\newpage
+\subt{6．実施手順}
+\begin{enumerate}
+\item \textbf{機器と寸法を記録する。}ガウスメータの型式・レンジ・分解能・精度仕様・実効検出点・感度軸を確認する。幅は3か所、厚みは少なくとも3か所を弱い接触で測り、軟らかい試料をつぶさない。全長$L_b$も測る。公称寸法しか分からない場合は、その旨を記録する。
+\item \textbf{位置決めと向きを固定する。}非磁性の支持台・スペーサ等を使用し、プローブの向きと検出点の位置を再現できる目印を設ける。金属製の測定工具や磁石は、磁場を測る間は測定部から離す。装置・周囲の物の配置を撮影する。
+\item \textbf{試料なしの背景を測る。}支持具とプローブ姿勢を測定時と同じにして、全7位置の背景成分を記録する。時刻も残す。計器の零調整は説明書に従う。\textbf{試料の近傍でゼロ調整して、その磁場を消した状態でMを推定しない。}
+\item \textbf{試料を置き、安定する待ち時間を確認する。}まずC2で、配置後5秒と10秒付近の表示を比べる。5秒を初期候補とし、表示や時間変化を確認して全条件で使う待ち時間を決める。必要なら延長する。5秒後の値を、無条件に平衡値とは呼ばない。
+\item \textbf{試料ありの7条件を3セット測る。}各配置で決めた待ち時間を置き、その後1秒間隔で表示値を3回記録する。その平均を\textbf{1配置の測定値}とする。次のセットではプローブをいったん移し、位置と姿勢を設定し直す。試料は保持したままにする。
+\item \textbf{試料を外し、背景7位置をもう一度測る。}支持具・周囲の配置・プローブ姿勢を保つ。前後の背景差を確認する。背景変動が大きい、非線形に変わる、途中で周囲の物が動いた場合は、その影響を単なるゼロ補正で隠さず記録する。
+\item \textbf{データを固定して解析する。}C1～C3のみでMを求め、V1～V4はMを変更せず予測する。確認点が合わないことを理由に、それらを無断で推定点へ混ぜない。再設定する場合は新しい試験として条件と理由を残す。
+\end{enumerate}
+
+\begin{tabularx}{\linewidth}{p{21mm}Y}
+\toprule
+セット1 & C1 → C2 → C3 → V1 → V2 → V3 → V4\\
+セット2 & V4 → V3 → V2 → V1 → C3 → C2 → C1\\
+セット3 & C2 → V1 → C1 → V3 → C3 → V4 → V2\\
+\bottomrule
+\end{tabularx}
+測定順を変えるのは、同じ条件が常に最初・最後になることを避け、時間変化や位置決めの順序による影響を見やすくするため。移動後の待ち時間は全条件でそろえる。
+
+\panel{\textbf{読み取り3回と、独立した配置3回は別物。}1秒間隔の表示3個は、同じ配置での時間変動をみるためのもの。3セットは、プローブの置き直しを含む再現性をみるためのもの。合計9表示を、独立な9回の位置決め測定とは扱わない。}
+
+\textbf{符号の確認：}基本は厚み方向の符号付き成分を記録する。N/S表示等がある場合は対応を確認する。絶対値しか記録できない場合、$|B_{\rm with}|-|B_{\rm bg}|$を符号付きの試料磁場と同一視しない。背景成分の符号等を確認し、必要ならモデル側も同じ絶対値処理にした推定へ変更する。本書の単純な差分・線形推定式は、符号付き成分を前提とする。
+
+\newpage
+\subt{7．MagpylibでMを推定する方法}
+\textbf{主となる校正モデル：}全黒部がほぼ一様な長方形なら、実測した全長$L_b$・幅w・厚みtを持つ、Magpylibの直方体磁石モデル（\texttt{magnet.Cuboid}）を使用する。自由長40 mmだけ、または点双極子1個へ置き換えた校正から始めない。形状が異なる場合は、分割した有限形状等へ変更する。
+
+初期中心軸を$\boldsymbol r=(0,0,z)$とすると、モデルの一例は次の通り。ここで寸法・座標は\textbf{m}へ換算して渡す。
+\[
+\text{磁石中心}=(0,0,L_b/2),\quad
+\text{寸法}=(w,t,L_b),\quad
+\boldsymbol M=(0,M,0),\quad
+\text{検出点}_i=(0,t/2+d_i,z_i).
+\]
+実物の反り・幅方向のずれ・測定側・感度軸の向きが異なる場合は、式の配置をそのまま使わず実際の配置を入力する。校正モデルも、磁化一定の近似であり、内部の磁化分布を直接測ったものではない。
+
+\textbf{(a) 測定値を整理する。}各配置の表示3回を平均し、3セットの値$b_{i1},b_{i2},b_{i3}$を作る。試料ありの値から、同じ位置・向きで測った背景成分を引く。前後の背景を時刻で線形補間する場合、それは背景ドリフトが一次的であるという近似である。非線形変動は補正だけで除去できない。
+
+\textbf{(b) 単位磁化の応答を求める。}MagpylibでM＝1 A/mを与え、各検出点の厚み方向成分を計算する。その係数を$c_i$［T/(A/m)］とする。全点で同じMを使うなら、背景差し引き後の測定値は
+\[
+\overline b_i \simeq c_i M\qquad(i=\mathrm{C1,C2,C3})
+\]
+と表せる。測定値$\overline b_i$もTへ統一する。1 $\mu$T＝$10^{-6}$ T、1 mT＝$10^{-3}$ T。
+
+\textbf{(c) 一つの係数を推定する。}最初は3条件の平均値に対する等重み最小二乗を基本とする。
+\[
+\widehat a=\frac{\sum_{i\in C}c_i\overline b_i}{\sum_{i\in C}c_i^2},\qquad
+M_{\rm eff}=|\widehat a|.
+\]
+符号は軸・極性と対応させて別に記録する。負値を理由なく絶対値へ置き換えて軸の確認を省略しない。重み付き推定を使うのは、各点の不確かさと相関を評価できる場合とする。各条件だけで求めた$\overline b_i/c_i$のばらつきも、距離依存の不整合の確認に使う。
+
+\textbf{(d) 確認点を予測する。}$\widehat a$を固定し、V1～V4で$B_{\rm pred,i}=c_i\widehat a$を求める。実測との差$r_i=\overline b_i-B_{\rm pred,i}$を$\mu$Tで示す。測定値がゼロ付近の場合、相対誤差［\%］だけを使わない。
+
+\panel{\textbf{保存する図：}①各距離・位置の実測値と予測値、推定点と確認点を区別した図。②距離または長手位置に対する残差。③条件別の$\overline b_i/c_i$。エラーバーは「配置3セットのSD」等、何を表すか明記する。SDは計器の絶対誤差や総不確かさそのものではない。}
+
+\newpage
+\subt{8．ばらつき・不確かさ・モデルの限界の扱い}
+\begin{tabularx}{\linewidth}{p{29mm}Y}
+\toprule
+要因 & 記録・評価方法\\\midrule
+置き直しの再現性 & 各条件の3セットのSDを求める。平均値のType A標準不確かさは、独立とみなせる場合にSD$/\sqrt{3}$。表示3回は配置内の読取りであり、独立配置数を9としない。\\
+表示の分解能 & q＝1 $\mu$T。丸め誤差を一様分布とみなす単独モデルなら$q/\sqrt{12}\simeq0.29\ \mu$T。これを計器の精度と呼ばない。繰返しSDに含まれる成分を重複加算しない。\\
+ガウスメータの精度 & 取扱説明書・校正情報の精度仕様を記録する。分解能だけで精度を決めない。感度係数等の共通誤差は、測定点を増やしても単純には減らない。\\
+背景・時間変化 & 全位置で測った前後の背景と時刻を保存する。複数セットで共有する背景の誤差を、各セット独立の誤差として扱わない。\\
+距離・検出点 & d、z、幅方向位置、実効検出点とプローブ先端の差を記録する。目盛り刻みだけを位置精度としない。バックラッシュや姿勢ずれも考える。\\
+寸法・軟らかさ & L、w、tの実測値・範囲・測り方を記録する。厚みをつぶして測ると、体積とMの推定へ系統的な影響が出る。\\
+向き & プローブ軸の傾きで別成分が混ざる。治具・目印でそろえ、写真を残す。\\
+モデル仮定 & 一様磁化・長方形・反り・固定具の影響など。これらの不適合を、読取りノイズと同じ扱いで消さない。\\
+\bottomrule
+\end{tabularx}
+
+\textbf{最小限の感度確認：}実際に見積もった距離・寸法の範囲で再計算し、Mの推定がどの程度変わるかを示す。根拠なく「距離誤差±0.1 mm」等を置かない。この上下限から得た幅を、統計的な95\%信頼区間とは呼ばない。
+
+\textbf{より丁寧に評価する場合：}モンテカルロ法等で、寸法・距離の共通ずれ、位置決めごとの変動、計器ゲイン、背景を変化させてMを再推定する。共通する誤差は全点へ同時に与える。入力の根拠と分布の仮定を記録する。不確かさが揃わない段階で、単に「M±2SD」を総合的な95\%区間として示さない。
+
+\subt{9．結果の判断と、曲げ研究への接続}
+\begin{itemize}
+\item 同じMで確認点も測定の不確かさの範囲内に説明でき、残差に明確な距離・位置依存がなければ、\textbf{その条件での有効磁化として使用する根拠}になる。均一磁化が唯一の原因であることまで証明しない。
+\item 確認点が合わない場合、距離・検出点・反り・全黒部形状・固定具・磁化の不均一等を点検する。原因を一つに断定せず、Mを変位ごと・位置ごとに合わせて済ませない。
+\item Mを固定して、既存の曲げ実形状モデルで$\Delta B_y$を計算し、曲げデータと比較する。この比較に用いる曲げデータでMを再調整すると、独立な検証ではなくなる。
+\item 厚み別の比較へ広げる際、全厚みで同じMを使うなら、その妥当性を別途確認する。最初は1 mmの同じ試料で本計画を完了し、必要に応じ他の厚みでも代表距離3点で確認する。
+\end{itemize}
+\textbf{今回の実験だけで断定しないこと：}粒子の追加回転がゼロであること、Mの真値が確定したこと、反磁界による磁化量変化が無いこと。本実験は、後の母材変形モデルへ入力する磁化を、曲げデータとは独立に推定・点検するためのもの。
+
+\newpage
+\subt{10．実験記録：基本情報}
+\begin{tabularx}{\linewidth}{p{37mm}Y}
+\toprule
+日付・担当・試料ID & \blank\quad\blank\quad\blank\\
+ガウスメータ型式 & \blank\quad レンジ：\blank\\
+分解能・精度仕様 & 分解能：\blank\quad 精度仕様：\blank\\
+実効検出点・軸・符号 & \blank\quad 参照した説明書の箇所：\blank\\
+黒部全長$L_b$ & \blank\ mm（つかみ内を含む）\\
+幅wの測定値 & \blank\quad\blank\quad\blank\ mm\\
+厚みtの測定値 & \blank\quad\blank\quad\blank\ mm\\
+寸法測定器・接触方法 & \blank\\
+支持・プローブの治具 & \blank\\
+待ち時間の確認 & 5秒付近：\blank\quad10秒付近：\blank\\
+採用した待ち時間 & 配置後\blank\ 秒、その後1秒間隔で表示3回\\
+写真・ファイル名 & \blank\\
+\bottomrule
+\end{tabularx}
+
+\subt{11．試料ありの記録欄（単位はすべて$\mu$T）}
+記録表は、各配置での表示3個と、その平均を残すためのもの。実際のd・z・時刻は同梱CSVへ記録する。\textbf{表示がmTなら、まず元の単位も残し、換算後の単位を混在させない。}
+
+\newcommand{\measurementtable}[2]{
+\textbf{セット#1：#2}\par
+\begin{tabularx}{\linewidth}{p{12mm}p{22mm}YYYp{23mm}}
+\toprule ID & 時刻 & 表示1 & 表示2 & 表示3 & 平均\\\midrule
+C1 & & & & & \\
+C2 & & & & & \\
+C3 & & & & & \\
+V1 & & & & & \\
+V2 & & & & & \\
+V3 & & & & & \\
+V4 & & & & & \\
+\bottomrule
+\end{tabularx}\par}
+\measurementtable{1}{C1→C2→C3→V1→V2→V3→V4}
+\measurementtable{2}{V4→V3→V2→V1→C3→C2→C1}
+
+\newpage
+\subt{実験記録の続き}
+\measurementtable{3}{C2→V1→C1→V3→C3→V4→V2}
+
+\textbf{背景：試料を置く前／試料を外した後}\par
+前後とも同じ位置・姿勢で測る。各欄には表示3回の平均を記入し、元の3表示は同梱CSVへ残す。
+\begin{tabularx}{\linewidth}{p{14mm}YYp{24mm}p{24mm}}
+\toprule ID & 前・時刻 & 後・時刻 & 前の背景 & 後の背景\\\midrule
+C1 & & & & \\
+C2 & & & & \\
+C3 & & & & \\
+V1 & & & & \\
+V2 & & & & \\
+V3 & & & & \\
+V4 & & & & \\
+\bottomrule
+\end{tabularx}
+
+\subt{12．解析結果の記録欄}
+\begin{tabularx}{\linewidth}{p{43mm}Y}
+\toprule
+入力した実測寸法・位置 & \blank\\
+モデルとバージョン & \blank\\
+推定に使用した点 & 原則C1・C2・C3のみ。変更時は理由：\blank\\
+有効磁化$M_{\rm eff}$ & \blank\ A/m（\blank\ kA/m）\\
+軸・磁化極性の対応 & \blank\\
+推定の不確かさ・感度範囲 & \blank\quad 算出方法：\blank\\
+確認点V1～V4の残差 & \blank\\
+残差の距離・位置依存 & \blank\\
+曲げ計算へ採用する値 & \blank\quad 採用範囲・条件：\blank\\
+未解決の点 & \blank\\
+\bottomrule
+\end{tabularx}
+
+\subt{補足：既存データを使う場合}
+以前の表面から1 mmの測定も、全黒部寸法・位置・プローブの向き・背景処理・符号が確認できれば推定や確認の候補になる。ただし、「固定端0 mm」は磁性体の物理端ではなく、その奥にも試料が続くことを踏まえて座標を対応させる。情報が不明な点を、新しい校正データと同じ確かさとして混ぜない。
+
+使用モデルの参照：Magpylib 5.2.3の\texttt{magnet.Cuboid}。長さm、磁化A/m、磁束密度TのSI単位を使用。\url{https://magpylib.readthedocs.io/en/stable/}。計器の精度・応答・検出点については、実機の取扱説明書を本実験の記録へ添付する。
+
+\end{document}

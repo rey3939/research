@@ -1,0 +1,106 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[margin=18mm,headheight=17pt]{geometry}
+\usepackage{fontspec}\setmainfont{Noto Sans CJK JP}
+\XeTeXlinebreaklocale "ja"\XeTeXlinebreakskip=0pt plus 1pt
+\usepackage{amsmath,array,tabularx,booktabs,xcolor,tikz,fancyhdr,enumitem}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage[unicode]{hyperref}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small LSM9DS1による未変形PMEの磁場測定：実験方法}
+\fancyhead[R]{\small 2026年12月8日}\fancyfoot[C]{\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}\setlength{\emergencystretch}{2em}
+\setlist[enumerate]{leftmargin=6mm,itemsep=5pt,topsep=3pt}
+\setlist[itemize]{leftmargin=5mm,itemsep=2pt,topsep=3pt}
+\renewcommand{\arraystretch}{1.18}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\subt}[1]{\par\vspace{3pt}{\large\bfseries #1}\par}
+\newcommand{\panel}[1]{\par\colorbox{blue!6}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\par}
+\begin{document}\fontsize{10}{14}\selectfont
+
+{\LARGE\bfseries LSM9DS1を使う実験方法}\par
+{\large 未変形PMEの磁場測定／試料固定・センサをステージで移動}\par
+
+\panel{\textbf{測定の区切り：同じ試料の一連の測定を1ブロックとする。}「試料なしの背景」→「試料ありの全位置・3セット」→「試料なしの背景」まで、同じゼロ基準で記録する。\textbf{ブロック内では再起動・ゼロ補正をし直さない。}次の試料へ替えるときは、試料を離して新しいブロックを開始してよい。}
+
+\subt{1．準備と軸合わせ}
+\begin{itemize}
+\item 試料：厚み1・2・3・4 mm。各厚みとも、曲げ測定に用いた同じ試料を優先する。幅は約10 mm。\textbf{黒部の全長$L_b$・幅・厚みを測って記録する。}自由長40 mmを黒部全長とはしない。
+\item 試料を未変形のまま固定し、センサだけをステージで移動する。距離は\textbf{試料表面から磁気センサの実効検出点まで}とする。検出点位置が不明な場合は、仮の基準とその位置の不確かさを記録する。
+\item 検出点を試料幅の中央へ合わせ、感度軸を厚み方向へ向ける。\textbf{LSM9DS1のZ軸が厚み方向ならZ成分を主成分とし、X・Y・Zの3軸すべてを保存する。}Y軸を厚み方向へ向ける配置でもよい。使用軸と正方向を記録する。
+\item 背景測定から試料あり測定まで、センサ姿勢・基板・配線の配置をできる限り再現する。ステージの平行移動でセンサを回転させない。測定レンジと単位換算は全ブロックで統一する。
+\end{itemize}
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,>=Latex,font=\small]
+\fill[gray!35] (0,0) rectangle (.38,2.5);\draw (0,0) rectangle (.38,2.5);
+\node[anchor=east] at (-.15,1.7){試料を固定};
+\draw[dotted] (.38,1.25)--(3.3,1.25);
+\fill[red] (3.3,1.25)circle(.055);
+\draw[fill=blue!7] (3.65,1.06) rectangle (5.3,1.44);
+\draw (3.35,1.25)--(3.65,1.25);
+\node[anchor=west] at (3.0,2.35){LSM9DS1：姿勢は固定};
+\draw[<->] (.38,.72)--node[below]{表面から検出点までの距離d}(3.3,.72);
+\draw[<->,thick] (2.75,.05)--(5.75,.05)node[right]{ステージで平行移動};
+\node[anchor=west] at (5.75,1.1){赤点：実効検出点};
+\node[anchor=west] at (5.75,1.65){厚み方向を向く軸を選ぶ};
+\end{tikzpicture}
+\end{center}
+
+\subt{2．測定位置と回数}
+距離は\textbf{10・15・20 mmを最初の候補}とする。まず厚み4 mm・最も近い位置で、補正前の全軸が測定範囲内にあるか確認する。飽和する場合は距離を広げ、信号が小さすぎる場合も条件を見直す。本測定前に代表条件で配置後5秒・10秒付近を比べ、変化が続く場合は待ち時間を延ばして全位置で統一する。以下は5秒採用時の例。
+
+\begin{tabularx}{\linewidth}{p{12mm}p{25mm}p{25mm}YY}
+\toprule
+ID & 長手位置z & 表面距離d & 厚み1 mm & 厚み2・3・4 mm\\\midrule
+C1 & $L_b/2$ & 10 mm & 測定 & 測定\\
+C2 & $L_b/2$ & 15 mm & 測定 & 測定\\
+C3 & $L_b/2$ & 20 mm & 測定 & 測定\\
+V1 & $L_b/2$ & 12.5 mm & 測定 & 省略可\\
+V2 & $L_b/2$ & 17.5 mm & 測定 & 省略可\\
+V3 & $L_b/4$ & 15 mm & 測定 & 測定\\
+V4 & $3L_b/4$ & 15 mm & 測定 & 省略可\\
+\bottomrule
+\end{tabularx}
+長手位置zは黒部全体の一端を0として記録する。曲げ試験の「つかみ出口を0としたzs」とは区別する。予定位置が固定具に隠れる場合は、露出した別位置へ変更して実座標を残す。
+
+各条件を\textbf{位置決めし直す3セット}で測る。試料ありの保存数は1 mmが21個、他の厚みは各12個を基本とする。1配置につき1秒平均を1個保存する。
+
+\newpage
+\subt{3．1試料・1ブロックの測定手順}
+\begin{enumerate}
+\item \textbf{試料を離して起動・基準取得する。}\par
+試料からの磁場が十分小さい状態でArduino・Pythonを起動し、起動時の基準取得が終わるまで待つ。試料を置くたび・位置を変えるたびのゼロ補正は行わない。
+
+\item \textbf{全測定位置で、試料なしの背景を保存する。}\par
+その試料で使用する全ステージ位置へ順に移動する。各位置で決めた待ち時間を置き、ボタンを押して1秒平均を1個保存する。位置によって背景がゼロからずれていても、その値を保存する。支持具・周囲の物の配置は試料あり測定と同じにする。
+
+\item \textbf{試料を固定し、測定範囲を再確認する。}\par
+試料を曲げずに取り付け、事前確認で決めた待ち時間を用いる。\textbf{±16 G設定の公称範囲は各軸±1.6 mT。}補正前の磁場または生データで範囲を確認し、上限付近も避ける。ゼロ補正後の値だけでは飽和判定しない。
+
+\item \textbf{試料ありの全位置を測る：セット1。}\par
+各位置へ移動し、例えば5秒保持してから平均保存ボタンを押す。\textbf{ボタンを押した後の1秒間}は触らず、その窓の平均を保存する。5秒保持なら、到達後およそ5～6秒の値になる。位置・実距離・時刻・Measurement\_IDを対応付ける。
+
+\item \textbf{同じ条件を、置き直しを含めてセット2・3も測る。}\par
+ステージを別位置へ移してから各測定位置へ設定し直す。センサの向きと試料の保持状態は変えない。同じ位置で平均ボタンを3回連続して押すことを、位置決め3セットの代わりにしない。
+
+\item \textbf{試料を外し、全位置の背景をもう一度保存する。}\par
+再起動・再ゼロ補正せず、試料だけを離す。前と同じ全ステージ位置・姿勢で、1秒平均を各1個保存する。固定具・周囲の配置を保ち、前後の背景変化も記録する。
+
+\item \textbf{保存を確認して、次の試料へ移る。}\par
+生データCSV・1秒平均CSV・条件対応表を、試料IDと厚みが分かるフォルダへ保存する。次の試料のブロックは、試料を離した状態から開始する。必要ならこの区切りで再起動・ゼロ補正してよい。
+\end{enumerate}
+
+\subt{4．測定順の例と、記録する項目}
+\begin{tabularx}{\linewidth}{p{19mm}YY}
+\toprule
+ & 厚み1 mm（7条件） & 他の厚み（4条件）\\\midrule
+セット1 & C1→C2→C3→V1→V2→V3→V4 & C1→C2→C3→V3\\
+セット2 & V4→V3→V2→V1→C3→C2→C1 & V3→C3→C2→C1\\
+セット3 & C2→V1→C1→V3→C3→V4→V2 & C2→V3→C1→C3\\
+\bottomrule
+\end{tabularx}
+
+\textbf{各保存値に対応付ける情報：}試料ID、厚み、黒部全長、幅、測定ID、背景前／試料あり／背景後、条件ID、セット番号、実際のd・z、ステージ座標、使用軸と正方向、時刻、Measurement\_ID。3軸の1秒平均と、生データを保存する。補正前の磁場・生のカウント値・範囲外フラグも、取得できるものは残す。
+
+\panel{\textbf{途中で再起動した場合：}再起動前後を同じゼロ基準のデータとしてつながない。その後は新ブロックとして、対応する位置の「試料なし・あり・なし」を取り直し、ブロックIDを分ける。\textbf{試料を近づけたままのゼロ補正は行わない。}}
+
+\end{document}

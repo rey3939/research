@@ -1,0 +1,8 @@
+{
+  "parts": 55,
+  "archive_size_bytes": 1146286904,
+  "archive_sha256": "085c88d4c056eca90ab8878f535d08be888afd8e3af4f566374d5f697208cf63",
+  "video_member": "t=3.mp4",
+  "video_size_bytes": 1146286782,
+  "csv_sha256": "7c69da26eae1988ae04c5fad1f992ead558e1f2dcae656b1bf7b6c40df2a1ce1"
+}

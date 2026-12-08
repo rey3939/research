@@ -1,0 +1,154 @@
+﻿t_mm,zs_mm,trial,sensor_axis,loading_points,loading_span_mT,constant_loading_means,zero_window_SD_points,longest_zero_SD_identical_run,flag,interpretation
+1,-5,1,X,9,0.001291263157894737,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,-5,1,Y,9,0.03723477894736843,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,-5,1,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+1,-5,2,X,9,0.009480557894736844,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,-5,2,Y,9,0.03858633157894737,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,-5,2,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+1,-5,3,X,9,0.004271700000000001,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,-5,3,Y,9,0.035844,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,-5,3,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+1,0,1,X,9,0.006699000000000002,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,0,1,Y,9,0.056529700000000016,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,0,1,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+1,0,2,X,9,0.0080765,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,0,2,Y,9,0.057019799999999995,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,0,2,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+1,0,3,X,9,0.008096800000000003,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,0,3,Y,9,0.05861770000000001,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,0,3,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+1,5,1,X,9,0.016103700000000006,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,5,1,Y,9,0.09438630000000002,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,5,1,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+1,5,2,X,9,0.017675500000000007,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,5,2,Y,9,0.08635879473684212,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,5,2,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+1,5,3,X,9,0.016469100000000004,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,5,3,Y,9,0.0897579,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,5,3,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+1,10,1,X,9,0.04384067368421053,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,10,1,Y,9,0.1492265210526316,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,10,1,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+1,10,2,X,9,0.04104370000000001,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,10,2,Y,9,0.14198400000000003,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,10,2,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+1,10,3,X,9,0.04017950000000001,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,10,3,Y,9,0.1324981,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,10,3,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+1,20,1,X,9,0.16245800000000002,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,20,1,Y,9,0.26266750000000005,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,20,1,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+1,20,2,X,9,0.16083110000000003,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,20,2,Y,9,0.25501730000000006,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,20,2,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+1,20,3,X,9,0.16252470000000005,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,20,3,Y,9,0.2598370171428572,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,20,3,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+1,30,1,X,9,0.41679380000000016,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,30,1,Y,9,0.38685420000000004,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,30,1,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+1,30,2,X,9,0.38375120000000007,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,30,2,Y,9,0.35716110000000006,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,30,2,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+1,30,3,X,9,0.37198162631578946,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,30,3,Y,9,0.3478142473684211,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,30,3,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+1,40,1,X,9,0.19307620000000006,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,40,1,Y,9,0.7502474000000001,False,3,3,>=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+1,40,1,Z,9,0.5436485000000002,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,40,2,X,9,0.18801570000000004,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,40,2,Y,9,0.7308841000000001,False,2,2,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,40,2,Z,9,0.5231977000000001,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,40,3,X,9,0.1879061105263158,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+1,40,3,Y,9,0.7280450000000002,False,3,3,>=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+1,40,3,Z,9,0.5224386631578948,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+2,20,1,X,9,0.2720413684210527,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+2,20,1,Y,9,0.3027111578947369,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+2,20,1,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+2,20,2,X,9,0.2576969,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+2,20,2,Y,9,0.28275580000000006,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+2,20,2,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+2,20,3,X,9,0.2634656105263159,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+2,20,3,Y,9,0.29278690000000007,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+2,20,3,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+2,30,1,X,9,0.5990697894736844,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+2,30,1,Y,9,0.34489776315789483,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+2,30,1,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+2,30,2,X,9,0.5893684609022558,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+2,30,2,Y,9,0.3377736842105264,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+2,30,2,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+2,30,3,X,9,0.5610543000000001,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+2,30,3,Y,9,0.32239010000000007,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+2,30,3,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+3,10,1,X,9,2.3535588000000005,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+3,10,1,Y,9,0.13833874142857147,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+3,10,1,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+3,10,2,X,9,2.1384223,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+3,10,2,Y,9,0.14325130000000005,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+3,10,2,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+3,10,3,X,9,2.2290502,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+3,10,3,Y,9,0.1374832,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+3,10,3,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+3,20,1,X,9,3.800856000000001,False,6,5,>=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+3,20,1,Y,9,0.5579455000000002,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+3,20,1,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+3,20,2,X,9,3.800856000000001,False,6,5,>=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+3,20,2,Y,9,0.5652650585714287,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+3,20,2,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+3,20,3,X,9,3.800856000000001,False,6,5,>=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+3,20,3,Y,9,0.7214273744360904,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+3,20,3,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+3,25,1,X,9,3.800855997,False,7,6,>=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+3,25,1,Y,9,0.768856701,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+3,25,1,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+3,25,2,X,9,3.800856000000001,False,7,6,>=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+3,25,2,Y,9,0.7633978315789476,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+3,25,2,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+3,25,3,X,9,3.800855997,False,7,6,>=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+3,25,3,Y,9,0.7987296,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+3,25,3,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+3,30,1,X,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+3,30,1,Y,9,0.9438584210526318,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+3,30,1,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+3,30,2,X,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+3,30,2,Y,9,0.970098232,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+3,30,2,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+3,30,3,X,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+3,30,3,Y,9,1.002106906,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+3,30,3,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+4,10,1,X,9,0.7158708000000001,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+4,10,1,Y,9,0.302174505263158,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+4,10,1,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+4,10,2,X,9,0.3535274000000001,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+4,10,2,Y,9,0.2833889157894738,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+4,10,2,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+4,10,3,X,9,3.800856000000001,False,3,2,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+4,10,3,Y,9,0.4247717000000001,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+4,10,3,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+4,20,1,X,9,3.800856414285715,False,5,4,>=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+4,20,1,Y,9,0.5794229000000001,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+4,20,1,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+4,20,2,X,9,3.800856000000001,False,4,3,>=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+4,20,2,Y,9,0.5709665000000002,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+4,20,2,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+4,20,3,X,9,3.734626131428572,False,6,6,>=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+4,20,3,Y,9,0.7014549,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+4,20,3,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+4,25,1,X,9,3.800856000000001,False,7,4,>=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+4,25,1,Y,9,0.7853374000000002,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+4,25,1,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+4,25,2,X,9,3.800855997,False,6,3,>=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+4,25,2,Y,9,0.7896149,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+4,25,2,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+4,25,3,X,9,3.800856000000001,False,7,4,>=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+4,25,3,Y,9,0.7838289421052633,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+4,25,3,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+4,30,1,X,9,3.800856000000001,False,7,4,>=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+4,30,1,Y,9,0.7924656000000002,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+4,30,1,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+4,30,2,X,9,3.800856000000001,False,7,4,>=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+4,30,2,Y,9,0.8475330894736844,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+4,30,2,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+4,30,3,X,9,3.800856000000001,False,7,4,>=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation
+4,30,3,Y,9,0.7633960000000002,False,0,0,no constant/plateau flag from this check,This check alone does not establish accuracy or absence of saturation
+4,30,3,Z,9,0.0,True,9,9,all loading means identical; all within-window SD zero; >=3 consecutive identical means with zero window SD,Check acquisition/range/raw ADC before physical interpretation

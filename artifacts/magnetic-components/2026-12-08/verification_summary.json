@@ -1,0 +1,15 @@
+{
+  "conditions": 17,
+  "source_files": 51,
+  "raw_window_rows": 699,
+  "mean_SD_rows": 243,
+  "all_sources_SHA256_verified": true,
+  "axes": "sensor axes, no specimen-coordinate transformation",
+  "additional_unit_conversion": false,
+  "additional_initial_zero_subtraction": false,
+  "Z_constant_loading_trials": 48,
+  "Z_zero_window_SD_points": 432,
+  "X_plateau_flag_trials": 18,
+  "Y_plateau_flag_trials": 2,
+  "flags_do_not_establish_cause": true
+}

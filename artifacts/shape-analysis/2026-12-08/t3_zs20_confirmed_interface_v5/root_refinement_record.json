@@ -1,0 +1,408 @@
+{
+  "method": "User-confirmed visible gray-interface points at z875..1250; transferred using median of three inside-face texture displacements per guide, >=2 valid, forward-backward <2px; root endpoint linearly extrapolated only from initial z875..975 fit",
+  "user_confirmation": "オレンジの位置で合っている",
+  "reference_interface_xz_px": [
+    [
+      914.0,
+      875.0
+    ],
+    [
+      914.0,
+      900.0
+    ],
+    [
+      916.0,
+      925.0
+    ],
+    [
+      916.0,
+      950.0
+    ],
+    [
+      915.0,
+      975.0
+    ],
+    [
+      919.0,
+      1000.0
+    ],
+    [
+      919.0,
+      1025.0
+    ],
+    [
+      918.0,
+      1050.0
+    ],
+    [
+      919.0,
+      1075.0
+    ],
+    [
+      919.0,
+      1100.0
+    ],
+    [
+      921.0,
+      1150.0
+    ],
+    [
+      923.0,
+      1200.0
+    ],
+    [
+      923.0,
+      1250.0
+    ]
+  ],
+  "visible_interface_z_px": [
+    875,
+    1250
+  ],
+  "extrapolated_z_px": [
+    815,
+    875
+  ],
+  "old_A_reference_px": [
+    843,
+    815
+  ],
+  "new_A_midpoint_px": [
+    853.6200000000002,
+    815.0
+  ],
+  "left_root_px": [
+    794.0,
+    815
+  ],
+  "right_root_px": [
+    913.2400000000005,
+    815
+  ],
+  "root_anchor_is_image_derived_extrapolation_not_direct_measurement": true,
+  "texture_tracking_quality": [
+    {
+      "record": 1,
+      "valid_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max_accepted_FB_px": 0.0
+    },
+    {
+      "record": 2,
+      "valid_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max_accepted_FB_px": 1.0174518823623657
+    },
+    {
+      "record": 3,
+      "valid_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max_accepted_FB_px": 1.3398226499557495
+    },
+    {
+      "record": 4,
+      "valid_counts": [
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max_accepted_FB_px": 0.9543676972389221
+    },
+    {
+      "record": 5,
+      "valid_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max_accepted_FB_px": 0.9782010912895203
+    },
+    {
+      "record": 6,
+      "valid_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max_accepted_FB_px": 1.418038249015808
+    },
+    {
+      "record": 7,
+      "valid_counts": [
+        3,
+        3,
+        3,
+        2,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max_accepted_FB_px": 1.733228087425232
+    },
+    {
+      "record": 8,
+      "valid_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max_accepted_FB_px": 0.974248468875885
+    },
+    {
+      "record": 9,
+      "valid_counts": [
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max_accepted_FB_px": 1.3536828756332397
+    },
+    {
+      "record": 10,
+      "valid_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max_accepted_FB_px": 0.6451876163482666
+    },
+    {
+      "record": 11,
+      "valid_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max_accepted_FB_px": 0.9878365397453308
+    },
+    {
+      "record": 12,
+      "valid_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max_accepted_FB_px": 0.9616647958755493
+    },
+    {
+      "record": 13,
+      "valid_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3
+      ],
+      "max_accepted_FB_px": 0.6950488686561584
+    },
+    {
+      "record": 14,
+      "valid_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max_accepted_FB_px": 1.1827806234359741
+    },
+    {
+      "record": 15,
+      "valid_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max_accepted_FB_px": 1.2654352188110352
+    },
+    {
+      "record": 16,
+      "valid_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max_accepted_FB_px": 1.390061855316162
+    },
+    {
+      "record": 17,
+      "valid_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "max_accepted_FB_px": 1.059780478477478
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "records": 17,
+  "rows": 1717,
+  "checks": [
+    {
+      "record": 1,
+      "nodes": 101,
+      "midpoint_definition_verified": true,
+      "B_is_corner_midpoint": true,
+      "window_inside_estimated_hold": true
+    },
+    {
+      "record": 2,
+      "nodes": 101,
+      "midpoint_definition_verified": true,
+      "B_is_corner_midpoint": true,
+      "window_inside_estimated_hold": true
+    },
+    {
+      "record": 3,
+      "nodes": 101,
+      "midpoint_definition_verified": true,
+      "B_is_corner_midpoint": true,
+      "window_inside_estimated_hold": true
+    },
+    {
+      "record": 4,
+      "nodes": 101,
+      "midpoint_definition_verified": true,
+      "B_is_corner_midpoint": true,
+      "window_inside_estimated_hold": true
+    },
+    {
+      "record": 5,
+      "nodes": 101,
+      "midpoint_definition_verified": true,
+      "B_is_corner_midpoint": true,
+      "window_inside_estimated_hold": true
+    },
+    {
+      "record": 6,
+      "nodes": 101,
+      "midpoint_definition_verified": true,
+      "B_is_corner_midpoint": true,
+      "window_inside_estimated_hold": true
+    },
+    {
+      "record": 7,
+      "nodes": 101,
+      "midpoint_definition_verified": true,
+      "B_is_corner_midpoint": true,
+      "window_inside_estimated_hold": true
+    },
+    {
+      "record": 8,
+      "nodes": 101,
+      "midpoint_definition_verified": true,
+      "B_is_corner_midpoint": true,
+      "window_inside_estimated_hold": true
+    },
+    {
+      "record": 9,
+      "nodes": 101,
+      "midpoint_definition_verified": true,
+      "B_is_corner_midpoint": true,
+      "window_inside_estimated_hold": true
+    },
+    {
+      "record": 10,
+      "nodes": 101,
+      "midpoint_definition_verified": true,
+      "B_is_corner_midpoint": true,
+      "window_inside_estimated_hold": true
+    },
+    {
+      "record": 11,
+      "nodes": 101,
+      "midpoint_definition_verified": true,
+      "B_is_corner_midpoint": true,
+      "window_inside_estimated_hold": true
+    },
+    {
+      "record": 12,
+      "nodes": 101,
+      "midpoint_definition_verified": true,
+      "B_is_corner_midpoint": true,
+      "window_inside_estimated_hold": true
+    },
+    {
+      "record": 13,
+      "nodes": 101,
+      "midpoint_definition_verified": true,
+      "B_is_corner_midpoint": true,
+      "window_inside_estimated_hold": true
+    },
+    {
+      "record": 14,
+      "nodes": 101,
+      "midpoint_definition_verified": true,
+      "B_is_corner_midpoint": true,
+      "window_inside_estimated_hold": true
+    },
+    {
+      "record": 15,
+      "nodes": 101,
+      "midpoint_definition_verified": true,
+      "B_is_corner_midpoint": true,
+      "window_inside_estimated_hold": true
+    },
+    {
+      "record": 16,
+      "nodes": 101,
+      "midpoint_definition_verified": true,
+      "B_is_corner_midpoint": true,
+      "window_inside_estimated_hold": true
+    },
+    {
+      "record": 17,
+      "nodes": 101,
+      "midpoint_definition_verified": true,
+      "B_is_corner_midpoint": true,
+      "window_inside_estimated_hold": true
+    }
+  ],
+  "scope": "file and algorithm consistency; not external validation of geometry or time synchronization"
+}

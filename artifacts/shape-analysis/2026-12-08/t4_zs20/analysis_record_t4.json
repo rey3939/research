@@ -1,0 +1,681 @@
+{
+  "thickness_mm": 4,
+  "black_free_length_mm": 40,
+  "transparent_length_mm": 10,
+  "source_conditions": {
+    "thickness_mm": 4,
+    "measurement_position_mm": 20,
+    "trial": 1,
+    "csv_exactly_matches_previous_file": "/workspace/pme_new_measurements_20261202/renamed_uploaded_21/t=4_zs=20_1.csv",
+    "black_free_length_mm": 40,
+    "transparent_length_mm": 10,
+    "width_mm": 10,
+    "geometry_conditions_status": "Video inspected. Same-protocol black free length40mm, transparent10mm and width10mm taken from prior context; user confirmed A and upper side-interface in t4 image.",
+    "nominal_displacement_order_mm": [
+      0,
+      0.5,
+      1,
+      1.5,
+      2,
+      2.5,
+      3,
+      3.5,
+      4,
+      3.5,
+      3,
+      2.5,
+      2,
+      1.5,
+      1,
+      0.5,
+      0
+    ],
+    "synchronization_cue": "No cue assumed as in previous recordings; inspect video",
+    "first_archive_part_name_note": "t=4.7z.001.001 valid first 7z part",
+    "A_and_upper_interface_user_confirmation": "両方この位置でよい",
+    "native_shape_tracking": "17 registered native representative images; upper confirmed interface guide tracking; dense lower controls transferred via >=3 of 5 interior patterns",
+    "root_geometry_policy": "Initial A is coordinate origin; each state root midpoint includes tracked lateral motion at original outlet height; no root forced to initial x."
+  },
+  "reference_A_px": [
+    871.0,
+    835.0
+  ],
+  "A_status": "User confirmed both A and upper side-interface in t4: 両方この位置でよい; no independent metrological position calibration",
+  "mm_per_pixel_provisional": 0.026338188476213824,
+  "original_oriented_frame_size_px": [
+    2160,
+    3840
+  ],
+  "ROI_origin_px": [
+    680.0,
+    720.0
+  ],
+  "time_matching": {
+    "threshold": 5,
+    "maxgap": 1,
+    "guard": 0.6,
+    "moves": [
+      [
+        21.658822,
+        22.688622
+      ],
+      [
+        28.867367,
+        29.897156
+      ],
+      [
+        37.105689,
+        39.165267
+      ],
+      [
+        44.314233,
+        45.344022
+      ],
+      [
+        46.373811,
+        47.4036
+      ],
+      [
+        52.552556,
+        55.641922
+      ],
+      [
+        56.671722,
+        57.701511
+      ],
+      [
+        60.790878,
+        62.850467
+      ],
+      [
+        69.029211,
+        70.059
+      ],
+      [
+        77.267533,
+        78.297333
+      ],
+      [
+        83.446278,
+        84.476078
+      ],
+      [
+        94.773967,
+        95.803767
+      ],
+      [
+        105.071856,
+        106.101644
+      ],
+      [
+        107.131444,
+        108.161233
+      ],
+      [
+        114.339978,
+        115.369767
+      ],
+      [
+        122.5783,
+        123.6081
+      ],
+      [
+        130.816633,
+        131.846422
+      ],
+      [
+        139.054956,
+        140.084756
+      ],
+      [
+        196.723156,
+        198.782733
+      ]
+    ],
+    "holds": [
+      [
+        0.0,
+        21.658822
+      ],
+      [
+        22.688622,
+        28.867367
+      ],
+      [
+        29.897156,
+        37.105689
+      ],
+      [
+        39.165267,
+        44.314233
+      ],
+      [
+        47.4036,
+        52.552556
+      ],
+      [
+        62.850467,
+        69.029211
+      ],
+      [
+        70.059,
+        77.267533
+      ],
+      [
+        78.297333,
+        83.446278
+      ],
+      [
+        84.476078,
+        94.773967
+      ],
+      [
+        95.803767,
+        105.071856
+      ],
+      [
+        108.161233,
+        114.339978
+      ],
+      [
+        115.369767,
+        122.5783
+      ],
+      [
+        123.6081,
+        130.816633
+      ],
+      [
+        131.846422,
+        139.054956
+      ],
+      [
+        140.084756,
+        196.723156
+      ],
+      [
+        198.782733,
+        215.724633
+      ],
+      [
+        198.782733,
+        215.724633
+      ]
+    ],
+    "all_detected_holds": [
+      [
+        0.0,
+        21.658822
+      ],
+      [
+        22.688622,
+        28.867367
+      ],
+      [
+        29.897156,
+        37.105689
+      ],
+      [
+        39.165267,
+        44.314233
+      ],
+      [
+        45.344022,
+        46.373811
+      ],
+      [
+        47.4036,
+        52.552556
+      ],
+      [
+        55.641922,
+        56.671722
+      ],
+      [
+        57.701511,
+        60.790878
+      ],
+      [
+        62.850467,
+        69.029211
+      ],
+      [
+        70.059,
+        77.267533
+      ],
+      [
+        78.297333,
+        83.446278
+      ],
+      [
+        84.476078,
+        94.773967
+      ],
+      [
+        95.803767,
+        105.071856
+      ],
+      [
+        106.101644,
+        107.131444
+      ],
+      [
+        108.161233,
+        114.339978
+      ],
+      [
+        115.369767,
+        122.5783
+      ],
+      [
+        123.6081,
+        130.816633
+      ],
+      [
+        131.846422,
+        139.054956
+      ],
+      [
+        140.084756,
+        196.723156
+      ],
+      [
+        198.782733,
+        215.724633
+      ]
+    ],
+    "feasible_offset_s": [
+      -4.560000000000073,
+      -2.220000000000123
+    ],
+    "estimated_video_minus_csv_s": -3.3900000000000983,
+    "threshold_px": 5,
+    "guard_s": 0.6,
+    "motion_quality_filter": "Quarter images used only for timing: early sequential optical flow; direct pattern re-anchoring after145s; require >=25 retained motion features for detection",
+    "time_association_caution": "No sync cue; parameter-dependent feasible offset range is not a confidence interval. 19 detected motion groups include non-command disturbances; no one-to-one 16-command fit."
+  },
+  "coordinate_status": "provisional 2D projected selected-side-face midpoint geometry, not 3D calibrated centroids",
+  "contour_method": "User-confirmed t4 A and upper side interface, transferred by native side texture; Revised lower face: dense visually specified contour points transferred by tracked interior texture; upper side texture optical flow + bounded local contrast edge search; robust guide knots; PCHIP; manually digitized lower-face and black-clear corner guides",
+  "source_raw_features_are_not_exact_material_coordinates": true,
+  "no_elastic_beam_or_magnetic_amplitude_fit": true,
+  "independent_xy_scale_and_perspective_calibration": false,
+  "root_position_is_tracked_not_fixed_to_initial_A": true,
+  "support_slip_cause_not_determined": true,
+  "root_tracking_method": "Median native-image motion of five texture patches at the user-confirmed initial outlet height, >=3 valid, FB<2px; transverse local translation transferred to two initial root edges, root width held at initial estimate; origin remains initial A; not proof of support slip",
+  "records": [
+    {
+      "record": 1,
+      "root_center_px": [
+        871.0,
+        835.0
+      ],
+      "root_dx_mm_from_initial": 0.0,
+      "B_left_px": [
+        800.0,
+        2356.0
+      ],
+      "B_right_px": [
+        947.0,
+        2351.0
+      ],
+      "B_center_px": [
+        873.5,
+        2353.5
+      ],
+      "black_endpoint_dx_from_initial_mm": 0.0,
+      "projected_curve_length_mm": 40.0
+    },
+    {
+      "record": 2,
+      "root_center_px": [
+        871.8421936035156,
+        835.0
+      ],
+      "root_dx_mm_from_initial": 0.02218185386285623,
+      "B_left_px": [
+        813.4885864257812,
+        2356.8216552734375
+      ],
+      "B_right_px": [
+        960.4274291992188,
+        2350.582763671875
+      ],
+      "B_center_px": [
+        886.9580078125,
+        2353.7022094726562
+      ],
+      "black_endpoint_dx_from_initial_mm": 0.3544595462799831,
+      "projected_curve_length_mm": 40.0080832672433
+    },
+    {
+      "record": 3,
+      "root_center_px": [
+        871.6832580566406,
+        835.0
+      ],
+      "root_dx_mm_from_initial": 0.017995779473692363,
+      "B_left_px": [
+        832.4467010498047,
+        2357.83740234375
+      ],
+      "B_right_px": [
+        979.2496643066406,
+        2350.697021484375
+      ],
+      "B_center_px": [
+        905.8481826782227,
+        2354.2672119140625
+      ],
+      "black_endpoint_dx_from_initial_mm": 0.8519925322420236,
+      "projected_curve_length_mm": 40.0323923603694
+    },
+    {
+      "record": 4,
+      "root_center_px": [
+        872.3842163085938,
+        835.0
+      ],
+      "root_dx_mm_from_initial": 0.03645775002759114,
+      "B_left_px": [
+        856.4560394287109,
+        2357.4580078125
+      ],
+      "B_right_px": [
+        1002.952392578125,
+        2348.5665283203125
+      ],
+      "B_center_px": [
+        929.704216003418,
+        2353.0122680664062
+      ],
+      "black_endpoint_dx_from_initial_mm": 1.4803172342558557,
+      "projected_curve_length_mm": 40.02176570073848
+    },
+    {
+      "record": 5,
+      "root_center_px": [
+        872.0192413330078,
+        835.0
+      ],
+      "root_dx_mm_from_initial": 0.026844970331507182,
+      "B_left_px": [
+        880.7498931884766,
+        2358.583984375
+      ],
+      "B_right_px": [
+        1027.5320739746094,
+        2347.4986572265625
+      ],
+      "B_center_px": [
+        954.140983581543,
+        2353.0413208007812
+      ],
+      "black_endpoint_dx_from_initial_mm": 2.123937424477943,
+      "projected_curve_length_mm": 40.05805655849029
+    },
+    {
+      "record": 6,
+      "root_center_px": [
+        872.34033203125,
+        835.0
+      ],
+      "root_dx_mm_from_initial": 0.03530191765976902,
+      "B_left_px": [
+        893.1024017333984,
+        2360.9151611328125
+      ],
+      "B_right_px": [
+        1039.90673828125,
+        2349.361328125
+      ],
+      "B_center_px": [
+        966.5045700073242,
+        2355.1382446289062
+      ],
+      "black_endpoint_dx_from_initial_mm": 2.4495718940021285,
+      "projected_curve_length_mm": 40.1363815473501
+    },
+    {
+      "record": 7,
+      "root_center_px": [
+        896.1891937255859,
+        835.0
+      ],
+      "root_dx_mm_from_initial": 0.6634377319083451,
+      "B_left_px": [
+        912.6134033203125,
+        2353.7049560546875
+      ],
+      "B_right_px": [
+        1059.094970703125,
+        2342.2919921875
+      ],
+      "B_center_px": [
+        985.8541870117188,
+        2347.9984741210938
+      ],
+      "black_endpoint_dx_from_initial_mm": 2.959205753606424,
+      "projected_curve_length_mm": 39.943665691948176
+    },
+    {
+      "record": 8,
+      "root_center_px": [
+        899.3870544433594,
+        835.0
+      ],
+      "root_dx_mm_from_initial": 0.7476635902137423,
+      "B_left_px": [
+        929.41845703125,
+        2353.9871826171875
+      ],
+      "B_right_px": [
+        1076.5357666015625,
+        2340.9224853515625
+      ],
+      "B_center_px": [
+        1002.9771118164062,
+        2347.454833984375
+      ],
+      "black_endpoint_dx_from_initial_mm": 3.4101925743763197,
+      "projected_curve_length_mm": 39.95776483291756
+    },
+    {
+      "record": 9,
+      "root_center_px": [
+        900.1197052001953,
+        835.0
+      ],
+      "root_dx_mm_from_initial": 0.766960283934528,
+      "B_left_px": [
+        952.0402984619141,
+        2351.2861328125
+      ],
+      "B_right_px": [
+        1098.1516418457031,
+        2336.31640625
+      ],
+      "B_center_px": [
+        1025.0959701538086,
+        2343.80126953125
+      ],
+      "black_endpoint_dx_from_initial_mm": 3.9927632341454964,
+      "projected_curve_length_mm": 39.9174314457854
+    },
+    {
+      "record": 10,
+      "root_center_px": [
+        899.8806762695312,
+        835.0
+      ],
+      "root_dx_mm_from_initial": 0.76066469490743,
+      "B_left_px": [
+        941.3382720947266,
+        2352.8702392578125
+      ],
+      "B_right_px": [
+        1087.4576721191406,
+        2338.9462890625
+      ],
+      "B_center_px": [
+        1014.3979721069336,
+        2345.9082641601562
+      ],
+      "black_endpoint_dx_from_initial_mm": 3.7109973452687353,
+      "projected_curve_length_mm": 39.94612246335419
+    },
+    {
+      "record": 11,
+      "root_center_px": [
+        893.4855499267578,
+        835.0
+      ],
+      "root_dx_mm_from_initial": 0.5922286519622632,
+      "B_left_px": [
+        915.5312805175781,
+        2354.0826416015625
+      ],
+      "B_right_px": [
+        1061.9127960205078,
+        2341.0105590820312
+      ],
+      "B_center_px": [
+        988.722038269043,
+        2347.546600341797
+      ],
+      "black_endpoint_dx_from_initial_mm": 3.0347397605435757,
+      "projected_curve_length_mm": 39.94320435532292
+    },
+    {
+      "record": 12,
+      "root_center_px": [
+        872.9711456298828,
+        835.0
+      ],
+      "root_dx_mm_from_initial": 0.051916405113918734,
+      "B_left_px": [
+        899.3136596679688,
+        2358.1348876953125
+      ],
+      "B_right_px": [
+        1045.8072357177734,
+        2344.7485961914062
+      ],
+      "B_center_px": [
+        972.5604476928711,
+        2351.4417419433594
+      ],
+      "black_endpoint_dx_from_initial_mm": 2.60907274187296,
+      "projected_curve_length_mm": 40.050681153035825
+    },
+    {
+      "record": 13,
+      "root_center_px": [
+        872.5518646240234,
+        835.0
+      ],
+      "root_dx_mm_from_initial": 0.040873302957098,
+      "B_left_px": [
+        877.8289642333984,
+        2358.6240234375
+      ],
+      "B_right_px": [
+        1024.4895477294922,
+        2347.1967163085938
+      ],
+      "B_center_px": [
+        951.1592559814453,
+        2352.910369873047
+      ],
+      "black_endpoint_dx_from_initial_mm": 2.0454041209618423,
+      "projected_curve_length_mm": 40.05053525740957
+    },
+    {
+      "record": 14,
+      "root_center_px": [
+        871.8367156982422,
+        835.0
+      ],
+      "root_dx_mm_from_initial": 0.022037575761309585,
+      "B_left_px": [
+        851.8581085205078,
+        2357.6666259765625
+      ],
+      "B_right_px": [
+        998.4652862548828,
+        2348.2334594726562
+      ],
+      "B_center_px": [
+        925.1616973876953,
+        2352.9500427246094
+      ],
+      "black_endpoint_dx_from_initial_mm": 1.3606755227982426,
+      "projected_curve_length_mm": 40.01628210190726
+    },
+    {
+      "record": 15,
+      "root_center_px": [
+        872.2819061279297,
+        835.0
+      ],
+      "root_dx_mm_from_initial": 0.033763085206225577,
+      "B_left_px": [
+        837.1474304199219,
+        2356.34814453125
+      ],
+      "B_right_px": [
+        983.7107391357422,
+        2348.1554565429688
+      ],
+      "B_center_px": [
+        910.429084777832,
+        2352.2518005371094
+      ],
+      "black_endpoint_dx_from_initial_mm": 0.9726451951326189,
+      "projected_curve_length_mm": 39.98254293019172
+    },
+    {
+      "record": 16,
+      "root_center_px": [
+        878.3327331542969,
+        835.0
+      ],
+      "root_dx_mm_from_initial": 0.193130907863653,
+      "B_left_px": [
+        810.6449737548828,
+        2349.8929443359375
+      ],
+      "B_right_px": [
+        957.2930755615234,
+        2343.6101684570312
+      ],
+      "B_center_px": [
+        883.9690246582031,
+        2346.7515563964844
+      ],
+      "black_endpoint_dx_from_initial_mm": 0.2757351446098839,
+      "projected_curve_length_mm": 39.824889042167385
+    },
+    {
+      "record": 17,
+      "root_center_px": [
+        876.2249603271484,
+        835.0
+      ],
+      "root_dx_mm_from_initial": 0.13761598987717538,
+      "B_left_px": [
+        810.9319610595703,
+        2351.6414794921875
+      ],
+      "B_right_px": [
+        957.53173828125,
+        2345.1309204101562
+      ],
+      "B_center_px": [
+        884.2318496704102,
+        2348.386199951172
+      ],
+      "black_endpoint_dx_from_initial_mm": 0.2826574793176559,
+      "projected_curve_length_mm": 39.86575418885805
+    }
+  ]
+}

@@ -1,3 +1,5 @@
+**Latest revision: [record17 = video180s (v2)](return17-180s-v2/README.md).**
+
 # t=4 mm, zs=20 mm: new-video shape analysis
 
 - [Coordinates, Excel and explanation PDF ZIP](t4_zs20_shape_coordinates.zip)

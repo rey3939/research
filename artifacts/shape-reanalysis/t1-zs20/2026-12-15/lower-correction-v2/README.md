@@ -1,3 +1,5 @@
+> Superseded correction candidate: use [selected-face-all17-v5](../selected-face-all17-v5/README.md). The v2 lower contour was not adopted.
+
 # t=1 mm, zs=20 mm: lower side-face correction v2
 
 17 states, 101 centreline points per state. The lower selected-side edges and the two black/transparent junction corners were visually digitised per frame, then interpolated. B is the midpoint of those corners.

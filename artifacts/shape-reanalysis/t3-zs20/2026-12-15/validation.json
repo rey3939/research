@@ -1,0 +1,23 @@
+{
+  "records": 17,
+  "points": 1717,
+  "point_midpoints_verified": true,
+  "finite_and_z_monotonic": true,
+  "initial_arc_length_mm": 40.0,
+  "full_resolution_for_final_contours": true,
+  "reduction_used_only_for_timing": true,
+  "csv_rows": 17,
+  "source_csv_sha256": "12acc06123e7e097c507616b78fc216795b1acea9bbf5fe49a2aae06602cac6c",
+  "no_bending_model_used": true,
+  "no_nominal_displacement_amplitude_fit": true,
+  "millimeter_coordinates_provisional": true,
+  "synchronization_is_estimated": true,
+  "revision": "t3_native_texture_and_lower_face_review",
+  "upper_native_pixel_coordinates_preserved": true,
+  "lower_guides_visually_selected_in_each_pose": true,
+  "lower_guides_transferred_by_texture": false,
+  "lower_contour_accuracy_not_independently_validated": true,
+  "magpylib_reader_17_states_passed": true,
+  "discretization_100_elements_all_states_passed": true,
+  "original_magnetic_csv_unchanged": true
+}

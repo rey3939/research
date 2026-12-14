@@ -1,4 +1,6 @@
-**Latest revision: [record17 = video180s (v2)](return17-180s-v2/README.md).**
+**Latest revision: [record17 = video193s (v3)](return17-193s-v3/README.md).**
+
+Previous revision: [record17 = video180s (v2)](return17-180s-v2/README.md).
 
 # t=4 mm, zs=20 mm: new-video shape analysis
 

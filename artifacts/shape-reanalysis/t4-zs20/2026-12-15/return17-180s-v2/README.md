@@ -1,3 +1,5 @@
+**Superseded by [193s revision v3](../return17-193s-v3/README.md).**
+
 # t4,zs20: record17 return replaced by video180s (v2)
 
 - [Coordinates, Excel and explanation PDF](t4_zs20_return180_v2_coordinates.zip)

@@ -1,0 +1,11 @@
+{
+  "completed_conditions": 18,
+  "blocked_conditions": 1,
+  "renamed_source_files": 57,
+  "completed_source_files": 54,
+  "independently_checked_mean_SD_groups": 648,
+  "source_bytes_preserved": true,
+  "additional_unit_scaling": false,
+  "additional_zero_subtraction": false,
+  "native_application_rendering_checked": false
+}

@@ -1,3 +1,5 @@
+**Latest correction: [B-near red edge v2](B-red-v2/README.md). Use v2 instead of the original coordinates below.**
+
 # t=3 mm, zs=20 mm: new-video shape analysis
 
 - [Coordinates, Excel and report ZIP](t3_zs20_shape_coordinates.zip)

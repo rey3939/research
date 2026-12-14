@@ -1,0 +1,58 @@
+[
+  {
+    "thickness_mm": 1,
+    "file": "shape_t1mm.csv",
+    "selected_version": "v5（指定側面・全17状態）",
+    "original_filename": "side_face_centerline_t1_userface_all17_v5_PROVISIONAL.csv",
+    "original_workspace_file": "/workspace/pme_video_t1_zs20_20261215/approved_face_all17_v5/deliverables/side_face_centerline_t1_userface_all17_v5_PROVISIONAL.csv",
+    "sha256": "3b21c5fc4eb3fd9e7658b0c1c21a025c6c1507ee6f726f79545f11277ac41a6d",
+    "records": 17,
+    "points_per_record": 101,
+    "units": "mm",
+    "source_condition": "zs=20 mm; video corresponds to magnetic CSV attachment-order trial1",
+    "record17_time_override": null,
+    "record17_csv_time_correspondence": "estimated_without_sync_cue"
+  },
+  {
+    "thickness_mm": 2,
+    "file": "shape_t2mm.csv",
+    "selected_version": "最終版",
+    "original_filename": "side_face_centerline_t2_20261215_PROVISIONAL.csv",
+    "original_workspace_file": "/workspace/pme_video_t2_zs20_20261215/deliverables/side_face_centerline_t2_20261215_PROVISIONAL.csv",
+    "sha256": "6bae34b027cde6d323a276d2e831b53c4b412890e948a10f152be32447c52ea7",
+    "records": 17,
+    "points_per_record": 101,
+    "units": "mm",
+    "source_condition": "zs=20 mm; video corresponds to magnetic CSV attachment-order trial1",
+    "record17_time_override": null,
+    "record17_csv_time_correspondence": "estimated_without_sync_cue"
+  },
+  {
+    "thickness_mm": 3,
+    "file": "shape_t3mm.csv",
+    "selected_version": "B点赤線修正v2",
+    "original_filename": "side_face_centerline_t3_20261215_PROVISIONAL.csv",
+    "original_workspace_file": "/workspace/pme_video_t3_zs20_20261215/red_edge_B_v2/deliverables/side_face_centerline_t3_20261215_PROVISIONAL.csv",
+    "sha256": "4ee2f4bb8b61c5599f75f97aeece8d02c93ea80416d588bfb7d5edbfc5b6f562",
+    "records": 17,
+    "points_per_record": 101,
+    "units": "mm",
+    "source_condition": "zs=20 mm; video corresponds to magnetic CSV attachment-order trial1",
+    "record17_time_override": null,
+    "record17_csv_time_correspondence": "estimated_without_sync_cue"
+  },
+  {
+    "thickness_mm": 4,
+    "file": "shape_t4mm.csv",
+    "selected_version": "17 return=193秒差替えv3",
+    "original_filename": "side_face_centerline_t4_20261215_return193_v3_PROVISIONAL.csv",
+    "original_workspace_file": "/workspace/pme_video_t4_zs20_20261215/return193_v3/deliverables/side_face_centerline_t4_20261215_return193_v3_PROVISIONAL.csv",
+    "sha256": "eccfaadd65214d3a1f02a582ab249db6002282d1de24c996b91468cb605fa132",
+    "records": 17,
+    "points_per_record": 101,
+    "units": "mm",
+    "source_condition": "zs=20 mm; video corresponds to magnetic CSV attachment-order trial1",
+    "record17_time_override": 193.00272222222222,
+    "record17_csv_time_correspondence": false
+  }
+]

@@ -1,0 +1,379 @@
+{
+  "t_mm": 3,
+  "zs_mm": 10,
+  "partial_loading_only": false,
+  "source_files": [
+    {
+      "trial": 1,
+      "source_path": "/workspace/attachments/14a48bcb-a22b-4146-aff3-22daae151b1f/averages.csv",
+      "renamed_path": "/workspace/pme_retake_t3_zs10_20261215/t3_zs10/t=3_zs=10_1.csv",
+      "file_id": "file_000000001be0820686aaca813cf3974d",
+      "sha256": "04d5fab4d0753e372519a2fdfa385f36c5b04046f15c8eceee27f6b1c883e8b8"
+    },
+    {
+      "trial": 2,
+      "source_path": "/workspace/attachments/5bc4e56e-0f49-42e6-9257-04ec2e8523ab/averages.csv",
+      "renamed_path": "/workspace/pme_retake_t3_zs10_20261215/t3_zs10/t=3_zs=10_2.csv",
+      "file_id": "file_000000000d9082069299fef8489581ba",
+      "sha256": "e5105947f5f360fc5774fb21f185b993c25f2c792bfae8ac120bde92572e9df6"
+    },
+    {
+      "trial": 3,
+      "source_path": "/workspace/attachments/07a828ad-9f43-4c78-ae01-db4a40a66518/averages.csv",
+      "renamed_path": "/workspace/pme_retake_t3_zs10_20261215/t3_zs10/t=3_zs=10_3.csv",
+      "file_id": "file_00000000ec4c8211acdee845697176b0",
+      "sha256": "b7aa3703f499fab1c4edd699ce6eaaf3a25493bdde9dd4de04e19a920b77474a"
+    }
+  ],
+  "displacement_mapping": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0
+  ],
+  "mapping_basis": "same as previous confirmed t3,zs10 protocol;9 records in each retake file;0,.5,...4 mm",
+  "statistic": "mean and sample SD of 3 trial-window means at the same branch and displacement (ddof=1)",
+  "units": "supplied *_mean_mT_nominal; no additional scaling",
+  "additional_zero_subtraction": false,
+  "peak_shared_between_branches": false,
+  "sequential_records": [
+    {
+      "data_row_1based": 1,
+      "displacement_mm": 0.0,
+      "source_measurement_ids": [
+        "1",
+        "1",
+        "1"
+      ],
+      "X": {
+        "values_mT": [
+          -0.00019026616541353386,
+          0.00152601052631579,
+          0.0016475728571428575
+        ],
+        "mean_mT": 0.0009944390726817046,
+        "sample_SD_mT": 0.0010277836474408167
+      },
+      "Y": {
+        "values_mT": [
+          0.0002057255639097745,
+          0.00042876390977443615,
+          0.00046731428571428587
+        ],
+        "mean_mT": 0.00036726791979949883,
+        "sample_SD_mT": 0.00014122139508968782
+      },
+      "Z": {
+        "values_mT": [
+          1.3671428571428575e-05,
+          1.3671428571428575e-05,
+          1.3671428571428575e-05
+        ],
+        "mean_mT": 1.3671428571428575e-05,
+        "sample_SD_mT": 0.0
+      }
+    },
+    {
+      "data_row_1based": 2,
+      "displacement_mm": 0.5,
+      "source_measurement_ids": [
+        "2",
+        "2",
+        "2"
+      ],
+      "X": {
+        "values_mT": [
+          -0.003345771428571429,
+          -0.0020996000000000005,
+          0.002082593571428572
+        ],
+        "mean_mT": -0.0011209259523809526,
+        "sample_SD_mT": 0.0028434378508978425
+      },
+      "Y": {
+        "values_mT": [
+          -0.046676742857142864,
+          -0.02658595714285715,
+          -0.027624985714285722
+        ],
+        "mean_mT": -0.03362922857142858,
+        "sample_SD_mT": 0.011311415334519372
+      },
+      "Z": {
+        "values_mT": [
+          1.3671428571428575e-05,
+          1.3671428571428575e-05,
+          1.3671428571428575e-05
+        ],
+        "mean_mT": 1.3671428571428575e-05,
+        "sample_SD_mT": 0.0
+      }
+    },
+    {
+      "data_row_1based": 3,
+      "displacement_mm": 1.0,
+      "source_measurement_ids": [
+        "3",
+        "3",
+        "3"
+      ],
+      "X": {
+        "values_mT": [
+          -0.007541003007518799,
+          -0.008369400000000003,
+          -0.0069828685714285734
+        ],
+        "mean_mT": -0.007631090526315791,
+        "sample_SD_mT": 0.0006976418647030372
+      },
+      "Y": {
+        "values_mT": [
+          -0.07246827443609023,
+          -0.06623475714285715,
+          -0.06403158571428573
+        ],
+        "mean_mT": -0.06757820576441104,
+        "sample_SD_mT": 0.004375850751136527
+      },
+      "Z": {
+        "values_mT": [
+          1.3671428571428575e-05,
+          1.3671428571428575e-05,
+          1.3671428571428575e-05
+        ],
+        "mean_mT": 1.3671428571428575e-05,
+        "sample_SD_mT": 0.0
+      }
+    },
+    {
+      "data_row_1based": 4,
+      "displacement_mm": 1.5,
+      "source_measurement_ids": [
+        "4",
+        "4",
+        "4"
+      ],
+      "X": {
+        "values_mT": [
+          -0.01342617142857143,
+          -0.01988209473684211,
+          -0.017083527142857144
+        ],
+        "mean_mT": -0.01679726443609023,
+        "sample_SD_mT": 0.003237467558684149
+      },
+      "Y": {
+        "values_mT": [
+          -0.11082184285714287,
+          -0.10832428872180454,
+          -0.09826608571428573
+        ],
+        "mean_mT": -0.10580407243107771,
+        "sample_SD_mT": 0.0066464559707889205
+      },
+      "Z": {
+        "values_mT": [
+          1.3671428571428575e-05,
+          1.3671428571428575e-05,
+          1.3671428571428575e-05
+        ],
+        "mean_mT": 1.3671428571428575e-05,
+        "sample_SD_mT": 0.0
+      }
+    },
+    {
+      "data_row_1based": 5,
+      "displacement_mm": 2.0,
+      "source_measurement_ids": [
+        "5",
+        "5",
+        "5"
+      ],
+      "X": {
+        "values_mT": [
+          -0.029416771428571433,
+          -0.03185146315789474,
+          -0.029130127142857152
+        ],
+        "mean_mT": -0.030132787243107775,
+        "sample_SD_mT": 0.0014953014450888407
+      },
+      "Y": {
+        "values_mT": [
+          -0.14939474285714288,
+          -0.14249239398496244,
+          -0.12998338571428575
+        ],
+        "mean_mT": -0.14062350751879701,
+        "sample_SD_mT": 0.009839702688569906
+      },
+      "Z": {
+        "values_mT": [
+          1.3671428571428575e-05,
+          1.3671428571428575e-05,
+          1.3671428571428575e-05
+        ],
+        "mean_mT": 1.3671428571428575e-05,
+        "sample_SD_mT": 0.0
+      }
+    },
+    {
+      "data_row_1based": 6,
+      "displacement_mm": 2.5,
+      "source_measurement_ids": [
+        "6",
+        "6",
+        "6"
+      ],
+      "X": {
+        "values_mT": [
+          -0.04071517142857144,
+          -0.04566156842105264,
+          -0.03893801000000001
+        ],
+        "mean_mT": -0.04177158328320803,
+        "sample_SD_mT": 0.003484044196804838
+      },
+      "Y": {
+        "values_mT": [
+          -0.1854649428571429,
+          -0.1791850255639098,
+          -0.16411348571428575
+        ],
+        "mean_mT": -0.17625448471177949,
+        "sample_SD_mT": 0.010973250785219485
+      },
+      "Z": {
+        "values_mT": [
+          1.3671428571428575e-05,
+          1.3671428571428575e-05,
+          1.3671428571428575e-05
+        ],
+        "mean_mT": 1.3671428571428575e-05,
+        "sample_SD_mT": 0.0
+      }
+    },
+    {
+      "data_row_1based": 7,
+      "displacement_mm": 3.0,
+      "source_measurement_ids": [
+        "7",
+        "7",
+        "7"
+      ],
+      "X": {
+        "values_mT": [
+          -0.0562610030075188,
+          -0.06148580000000001,
+          -0.06296156857142858
+        ],
+        "mean_mT": -0.06023612385964913,
+        "sample_SD_mT": 0.003520747443496209
+      },
+      "Y": {
+        "values_mT": [
+          -0.23426080075187972,
+          -0.2293220571428572,
+          -0.23285508571428576
+        ],
+        "mean_mT": -0.23214598120300756,
+        "sample_SD_mT": 0.002544586216824167
+      },
+      "Z": {
+        "values_mT": [
+          1.3671428571428575e-05,
+          1.3671428571428575e-05,
+          1.3671428571428575e-05
+        ],
+        "mean_mT": 1.3671428571428575e-05,
+        "sample_SD_mT": 0.0
+      }
+    },
+    {
+      "data_row_1based": 8,
+      "displacement_mm": 3.5,
+      "source_measurement_ids": [
+        "8",
+        "8",
+        "8"
+      ],
+      "X": {
+        "values_mT": [
+          -0.07473217142857144,
+          -0.08112750000000002,
+          -0.07554458571428574
+        ],
+        "mean_mT": -0.0771347523809524,
+        "sample_SD_mT": 0.0034815986852257956
+      },
+      "Y": {
+        "values_mT": [
+          -0.2813244428571429,
+          -0.2647281571428572,
+          -0.2709668857142858
+        ],
+        "mean_mT": -0.27233982857142863,
+        "sample_SD_mT": 0.008382893530535016
+      },
+      "Z": {
+        "values_mT": [
+          1.3671428571428575e-05,
+          1.3671428571428575e-05,
+          1.3671428571428575e-05
+        ],
+        "mean_mT": 1.3671428571428575e-05,
+        "sample_SD_mT": 0.0
+      }
+    },
+    {
+      "data_row_1based": 9,
+      "displacement_mm": 4.0,
+      "source_measurement_ids": [
+        "9",
+        "9",
+        "9"
+      ],
+      "X": {
+        "values_mT": [
+          -0.09177257142857144,
+          -0.09947335789473685,
+          -0.0865356892857143
+        ],
+        "mean_mT": -0.0925938728696742,
+        "sample_SD_mT": 0.006507819857839489
+      },
+      "Y": {
+        "values_mT": [
+          -0.32577564285714294,
+          -0.3178843939849625,
+          -0.3033076857142858
+        ],
+        "mean_mT": -0.3156559075187971,
+        "sample_SD_mT": 0.01139854764830714
+      },
+      "Z": {
+        "values_mT": [
+          1.3671428571428575e-05,
+          1.3671428571428575e-05,
+          1.3671428571428575e-05
+        ],
+        "mean_mT": 1.3671428571428575e-05,
+        "sample_SD_mT": 0.0
+      }
+    }
+  ],
+  "y_axis_range_mT": [
+    -0.35,
+    0.05
+  ],
+  "y_axis_tick_mT": 0.05,
+  "axis_method": "nice limits enclosing means +/- sample SD; actual Sma4 Clear Scale not executed",
+  "native_application_rendering_checked": false,
+  "native_structure_and_embedded_data_verified": true,
+  "repeated_XY_output_runs": []
+}

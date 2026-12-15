@@ -1,0 +1,27 @@
+{
+  "t_mm": 3,
+  "zs_mm": 10,
+  "trial_count": 3,
+  "points_each_trial": 9,
+  "displacement_mm": [
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0
+  ],
+  "row_mapping_basis": "previous confirmed0,.5,...4mm one-way protocol",
+  "statistics": "mean and sample SD(ddof1) across3 trial averages, not within-windowSD",
+  "source_files_unchanged": true,
+  "source_nominal_mT_columns_used": true,
+  "additional_conversion_factor_applied": false,
+  "additional_zero_subtraction": false,
+  "all27_means_and_SDs_verified": true,
+  "SMP_embedded_data_equals_csv": true,
+  "Sma4_native_render_not_checked": true,
+  "Z_all27_saved_means_identical": true
+}

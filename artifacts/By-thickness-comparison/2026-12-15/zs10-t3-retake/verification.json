@@ -1,0 +1,17 @@
+{
+  "zs_mm": 10,
+  "thicknesses_mm": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "branch": "loading",
+  "points_per_curve": 9,
+  "three_repeat_mean_and_sample_SD_preserved": true,
+  "t3_source": "new retake",
+  "additional_unit_scaling": false,
+  "additional_zero_subtraction": false,
+  "SMP_embedded_data_verified": true,
+  "native_Sma4_render_not_checked": true
+}

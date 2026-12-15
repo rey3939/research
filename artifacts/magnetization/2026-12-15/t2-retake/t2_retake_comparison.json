@@ -1,0 +1,47 @@
+{
+  "same_specimen_no_remagnetization_user_confirmed": true,
+  "row_order_assumed_same_confirmed_prior_protocol": true,
+  "previous_fit": {
+    "t_mm": "2",
+    "M_signed_Apm": "96880.04474140746",
+    "M_effective_Apm": "96880.04474140746",
+    "M_effective_kApm": "96.88004474140746",
+    "M_set_repeat_SD_Apm": "83.12692199549329",
+    "mu0_M_T": "0.1217430547195484",
+    "mu0_M_label": "equivalent polarization; not a measured remanent flux density",
+    "residual_RMSE_uT": "10.242813177098757",
+    "max_absolute_residual_uT": "14.40333466216498",
+    "min_distance_specific_M_Apm": "93369.11326478077",
+    "max_distance_specific_M_Apm": "97872.24921518638",
+    "distance_specific_M_span_percent_of_common_M": "4.648156348838816",
+    "independent_validation_points": "0",
+    "before_only_M_Apm": "96841.59569591428",
+    "after_only_M_Apm": "96906.46157378882",
+    "average_before_after_M_Apm": "96874.02863485155"
+  },
+  "retake_fit": {
+    "t_mm": "2",
+    "M_signed_Apm": "101667.32242462558",
+    "M_effective_Apm": "101667.32242462558",
+    "M_effective_kApm": "101.66732242462558",
+    "M_set_repeat_SD_Apm": "2263.469315156003",
+    "mu0_M_T": "0.12775892527887106",
+    "mu0_M_label": "equivalent polarization; not a measured remanent flux density",
+    "residual_RMSE_uT": "17.72790333890149",
+    "max_absolute_residual_uT": "22.446662842123434",
+    "min_distance_specific_M_Apm": "96195.76344428372",
+    "max_distance_specific_M_Apm": "103525.87903316232",
+    "distance_specific_M_span_percent_of_common_M": "7.209903255112304",
+    "independent_validation_points": "0",
+    "before_only_M_Apm": "101617.37625102705",
+    "after_only_M_Apm": "101706.98898809493",
+    "average_before_after_M_Apm": "101662.18261956099"
+  },
+  "change_percent": 4.941448670875759,
+  "near20mm_corrected_each_set_mT": [
+    1.00494406836435,
+    0.9488808009707416,
+    0.951705599093383
+  ],
+  "independent_validation_points": 0
+}
